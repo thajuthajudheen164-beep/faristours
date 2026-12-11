@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="ml" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>FARIS Tours and Travels | Premium Umrah, Visa &amp; Global Travel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sapphire: '#071326',
+                        sapphireLight: '#0E2242',
+                        royalGold: '#D4AF37',
+                        champagne: '#F3D88B',
+                        ivory: '#FAF7F0',
+                        alabaster: '#F3EFE4',
+                        emeraldLux: '#0D5C46',
+                        waGreen: '#16A34A'
+                    },
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans Malayalam"', '"IBM Plex Sans Arabic"', '"Noto Sans Devanagari"', 'sans-serif'],
+                        display: ['"Cinzel"', '"Inter"', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .lux-hero-bg {
+            background:
+                radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.25), transparent 42%),
+                radial-gradient(circle at 12% 85%, rgba(13, 92, 70, 0.30), transparent 48%),
+                linear-gradient(135deg, #050D1A 0%, #0A1B36 55%, #071326 100%);
+        }
+        .gold-border-glow {
+            box-shadow: 0 12px 35px -10px rgba(212, 175, 55, 0.32), 0 4px 14px -4px rgba(7, 19, 38, 0.14);
+        }
+        .insta-lux-grad {
+            background: linear-gradient(45deg, #F58529 0%, #DD2A7B 52%, #8134AF 100%);
+        }
+        .lang-btn.is-active {
+            background: linear-gradient(135deg, #D4AF37 0%, #B88E1B 100%);
+            color: #071326;
+            font-weight: 800;
+            box-shadow: 0 2px 10px rgba(212, 175, 55, 0.45);
+        }
+        button, a, select, input, textarea {
+            touch-action: manipulation;
+        }
+        .modal-backdrop {
+            z-index: 120;
+        }
+        #toast-container {
+            z-index: 150;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-sapphire font-sans antialiased selection:bg-royalGold/30 selection:text-sapphire pb-24 md:pb-10 overflow-x-hidden">
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="fixed top-20 inset-x-4 sm:inset-x-auto sm:right-6 sm:left-auto flex flex-col gap-2 max-w-md pointer-events-none"></div>
+
+    <!-- Top Quick Contact & Language Bar -->
+    <div class="bg-sapphire text-champagne text-xs border-b border-royalGold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3" dir="ltr">
+                <button type="button" data-phone-sheet="966544672997" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-royalGold hover:text-sapphire font-bold transition min-h-[34px]">
+                    <i class="fa-solid fa-phone text-royalGold"></i>
+                    <span>+966544672997</span>
+                    <i class="fa-brands fa-whatsapp text-emerald-300"></i>
+                </button>
+                <button type="button" data-phone-sheet="917025443638" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-royalGold hover:text-sapphire font-bold transition min-h-[34px]">
+                    <i class="fa-solid fa-phone-volume text-emerald-300"></i>
+                    <span>+917025443638</span>
+                    <i class="fa-brands fa-whatsapp text-emerald-300"></i>
+                </button>
+                <a href="mailto:fadilshahulm@gmail.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-royalGold hover:text-sapphire font-semibold transition min-h-[34px]">
+                    <i class="fa-solid fa-envelope text-champagne"></i>
+                    <span>fadilshahulm@gmail.com</span>
+                </a>
+                <a href="https://maps.app.goo.gl/D35adqW7wdWEdc7b7?g_st=awb" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-royalGold/20 hover:bg-royalGold hover:text-sapphire text-champagne font-bold transition min-h-[34px]">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="top_live_loc">Location</span>
+                </a>
+            </div>
+
+            <!-- 4 Languages: English, Arabic, Hindi, Malayalam -->
+            <div class="flex items-center gap-1 bg-sapphireLight p-1 rounded-xl border border-royalGold/30" dir="ltr">
+                <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-lg text-[11px] font-bold text-champagne transition min-h-[30px]">English</button>
+                <button type="button" data-lang="ar" class="lang-btn px-2.5 py-1 rounded-lg text-[11px] font-bold text-champagne transition min-h-[30px]">العربية</button>
+                <button type="button" data-lang="hi" class="lang-btn px-2.5 py-1 rounded-lg text-[11px] font-bold text-champagne transition min-h-[30px]">हिन्दी</button>
+                <button type="button" data-lang="ml" class="lang-btn px-2.5 py-1 rounded-lg text-[11px] font-bold text-champagne transition min-h-[30px]">മലയാളം</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-royalGold/30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                <a href="#home" class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-sapphire p-1 border-2 border-royalGold shadow-md overflow-hidden shrink-0 flex items-center justify-center">
+                        <span class="font-display font-extrabold text-champagne text-lg">FT</span>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="font-display font-extrabold text-sm sm:text-lg tracking-wide text-sapphire truncate">
+                            FARIS Tours and Travels
+                        </div>
+                        <p data-i18n="brand_sub" class="text-[10px] sm:text-[11px] text-slate-600 font-medium truncate">
+                            Premium Umrah, Visa &amp; Global Travel
+                        </p>
+                    </div>
+                </a>
+
+                <button type="button" id="header-admin-trigger" data-open-admin-modal
+                        class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-2xl bg-gradient-to-r from-sapphire via-sapphireLight to-sapphire text-champagne border border-royalGold/70 hover:border-royalGold shadow-md active:scale-95 transition min-h-[44px]">
+                    <span class="w-7 h-7 rounded-xl bg-royalGold text-sapphire flex items-center justify-center shadow-inner">
+                        <i class="fa-solid fa-crown text-xs"></i>
+                    </span>
+                    <span class="text-left leading-tight">
+                        <span class="block text-[9px] uppercase tracking-wider text-royalGold font-bold">Admin</span>
+                        <span id="header-admin-status-label" class="block text-xs font-extrabold text-white" data-i18n="admin_login_cta">Admin Login</span>
+                    </span>
+                </button>
+            </div>
+
+            <nav class="hidden xl:flex items-center gap-4 text-xs font-bold text-sapphire">
+                <a href="#about" data-i18n="nav_about" class="hover:text-royalGold transition py-2">About</a>
+                <a href="#highlights" data-i18n="nav_umrah_visa" class="hover:text-royalGold transition py-2">Umrah &amp; Visa</a>
+                <a href="#updates" data-i18n="nav_updates" class="hover:text-royalGold transition py-2">Updates &amp; Stay</a>
+                <a href="#tickets" data-i18n="nav_tickets" class="hover:text-royalGold transition py-2">Ticket &amp; Packages</a>
+                <a href="#food-menu" data-i18n="nav_food" class="hover:text-royalGold transition py-2">Weekly Menu</a>
+                <a href="#foreign-travel" data-i18n="nav_foreign" class="hover:text-royalGold transition py-2">Foreign Travel</a>
+                <a href="#reviews" data-i18n="nav_reviews" class="hover:text-royalGold transition py-2">Reviews</a>
+                <a href="#location" data-i18n="nav_location" class="hover:text-royalGold transition py-2">Location</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button type="button" id="header-logout-btn" data-admin-logout
+                        class="hidden items-center gap-1.5 px-3 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 active:scale-95 text-white font-bold text-xs shadow transition min-h-[44px]">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span data-i18n="logout_btn">Logout</span>
+                </button>
+                <a href="https://www.instagram.com/faristoursandtravels?hvrq=MXhoY3VvbGRsNDI2cQ=="
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl insta-lux-grad hover:opacity-95 active:scale-95 text-white font-bold text-xs shadow-md transition min-h-[44px]">
+                    <i class="fa-brands fa-instagram text-base"></i>
+                    <span class="hidden md:inline">Instagram</span>
+                </a>
+                <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu"
+                        class="xl:hidden w-11 h-11 rounded-xl bg-alabaster border border-royalGold/40 text-sapphire flex items-center justify-center active:scale-95 transition min-w-[44px] min-h-[44px]">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-nav-drawer" class="hidden xl:hidden bg-sapphire text-ivory border-t border-royalGold/30 px-4 py-4 space-y-2 shadow-2xl">
+            <div class="grid grid-cols-2 gap-2">
+                <a href="#about" data-close-drawer data-i18n="nav_about" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-building-columns text-royalGold"></i><span>About</span>
+                </a>
+                <a href="#highlights" data-close-drawer data-i18n="nav_umrah_visa" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-kaaba text-royalGold"></i><span>Umrah &amp; Visa</span>
+                </a>
+                <a href="#updates" data-close-drawer data-i18n="nav_updates" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-hotel text-royalGold"></i><span>Updates &amp; Stay</span>
+                </a>
+                <a href="#tickets" data-close-drawer data-i18n="nav_tickets" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-ticket text-royalGold"></i><span>Ticket &amp; Packages</span>
+                </a>
+                <a href="#food-menu" data-close-drawer data-i18n="nav_food" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-utensils text-royalGold"></i><span>Weekly Menu</span>
+                </a>
+                <a href="#foreign-travel" data-close-drawer data-i18n="nav_foreign" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-plane-departure text-royalGold"></i><span>Foreign Travel</span>
+                </a>
+                <a href="#reviews" data-close-drawer data-i18n="nav_reviews" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-star text-royalGold"></i><span>Reviews</span>
+                </a>
+                <a href="#location" data-close-drawer data-i18n="nav_location" class="px-3.5 py-3 rounded-xl bg-white/5 hover:bg-royalGold hover:text-sapphire font-bold text-xs transition flex items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-location-dot text-royalGold"></i><span>Location</span>
+                </a>
+            </div>
+            <button type="button" data-open-admin-modal
+                    class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-xs shadow-lg active:scale-[0.99] transition flex items-center justify-center gap-2 min-h-[48px]">
+                <i class="fa-solid fa-crown"></i>
+                <span data-i18n="admin_login_cta">Admin Login</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Active Admin Banner -->
+    <div id="admin-active-ribbon" class="hidden bg-gradient-to-r from-emeraldLux via-emerald-800 to-sapphire text-white border-b border-royalGold/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5 text-xs sm:text-sm font-bold">
+                <span class="w-8 h-8 rounded-xl bg-royalGold text-sapphire flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-crown"></i>
+                </span>
+                <div>
+                    <span data-i18n="admin_ribbon_title" class="font-extrabold text-champagne">Admin Mode Active</span>
+                    <span class="text-white/80 text-xs block sm:inline sm:ml-2">— Admin image upload &amp; size controls unlocked</span>
+                </div>
+            </div>
+            <button type="button" data-admin-logout
+                    class="px-4 py-2 rounded-xl bg-white/15 hover:bg-red-600 text-white font-bold text-xs transition flex items-center gap-1.5 min-h-[40px]">
+                <i class="fa-solid fa-lock"></i>
+                <span data-i18n="logout_btn">Logout</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="lux-hero-bg text-ivory relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-5">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-royalGold/15 border border-royalGold/50 text-champagne text-xs font-bold">
+                    <i class="fa-solid fa-kaaba text-royalGold"></i>
+                    <span data-i18n="hero_badge">FARIS Tours and Travels • Premium Umrah, Visa &amp; Global Travel</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+                    <span class="block font-display text-champagne">FARIS Tours and Travels</span>
+                    <span data-i18n="hero_sub" class="block text-xl sm:text-3xl text-white mt-2">
+                        Premium Umrah Packages, Visa &amp; Global Travel
+                    </span>
+                </h1>
+                <p data-i18n="hero_desc" class="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+                    Specializing primarily in complete, comfortable Umrah packages alongside visa assistance, tourist packages, flight tickets, special accommodations, and daily meals.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1" dir="ltr">
+                    <button type="button" data-phone-sheet="966544672997" class="px-4 py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne hover:brightness-105 active:scale-[0.98] text-sapphire font-extrabold text-sm shadow-lg transition flex items-center justify-between gap-2 min-h-[50px]">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-phone"></i><span>+966544672997</span></span>
+                        <span class="text-[11px] px-2 py-0.5 rounded-lg bg-sapphire text-champagne">Call / WhatsApp</span>
+                    </button>
+                    <button type="button" data-phone-sheet="917025443638" class="px-4 py-3.5 rounded-2xl bg-emeraldLux hover:bg-emerald-700 active:scale-[0.98] text-white font-extrabold text-sm border border-emerald-300/30 shadow-lg transition flex items-center justify-between gap-2 min-h-[50px]">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-phone-volume"></i><span>+917025443638</span></span>
+                        <span class="text-[11px] px-2 py-0.5 rounded-lg bg-white/15 text-white">Call / WhatsApp</span>
+                    </button>
+                    <a href="https://www.instagram.com/faristoursandtravels?hvrq=MXhoY3VvbGRsNDI2cQ==" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-2xl insta-lux-grad hover:opacity-95 active:scale-[0.98] text-white font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2 min-h-[50px]">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        <span data-i18n="btn_insta">Instagram Page</span>
+                    </a>
+                    <a href="https://maps.app.goo.gl/D35adqW7wdWEdc7b7?g_st=awb" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 active:scale-[0.98] text-champagne font-extrabold text-sm border border-royalGold/50 shadow-lg transition flex items-center justify-center gap-2 min-h-[50px]">
+                        <i class="fa-solid fa-location-dot text-royalGold"></i>
+                        <span data-i18n="btn_loc">Live Location</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 rounded-3xl bg-sapphireLight/95 border border-royalGold/50 p-6 space-y-4 shadow-2xl">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-royalGold" data-i18n="quick_desk">Direct Desk</span>
+                    <button type="button" data-open-admin-modal class="px-3 py-1.5 rounded-xl bg-royalGold text-sapphire text-xs font-extrabold flex items-center gap-1.5 min-h-[36px]">
+                        <i class="fa-solid fa-crown"></i><span>Admin</span>
+                    </button>
+                </div>
+                <a href="mailto:fadilshahulm@gmail.com" dir="ltr" class="p-3.5 rounded-2xl bg-white/5 hover:bg-royalGold/20 border border-royalGold/30 text-champagne text-xs font-bold flex items-center gap-2.5 transition">
+                    <i class="fa-solid fa-envelope text-royalGold text-base"></i>
+                    <span class="truncate">fadilshahulm@gmail.com</span>
+                </a>
+                <a href="https://maps.app.goo.gl/D35adqW7wdWEdc7b7?g_st=awb" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-emeraldLux/30 hover:bg-emeraldLux/50 border border-emerald-400/30 text-white text-xs font-bold flex items-center gap-2.5 transition">
+                    <i class="fa-solid fa-location-dot text-emerald-300 text-base"></i>
+                    <span data-i18n="open_map_card">Open Location in Google Maps</span>
+                </a>
+                <a href="https://www.instagram.com/faristoursandtravels?hvrq=MXhoY3VvbGRsNDI2cQ==" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl insta-lux-grad text-white text-xs font-extrabold flex items-center gap-2.5 transition">
+                    <i class="fa-brands fa-instagram text-base"></i>
+                    <span>@faristoursandtravels</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. ABOUT SECTION (WITH ADMIN-ONLY IMAGE + SIZE OPTION) -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-royalGold/30 pb-4">
+            <div>
+                <span class="px-3 py-1 rounded-full bg-royalGold/20 text-sapphire text-xs font-extrabold uppercase tracking-wider" data-i18n="about_kicker">About Us</span>
+                <h2 data-i18n="about_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                    About FARIS Tours and Travels
+                </h2>
+            </div>
+            <button type="button" id="open-about-modal-btn" data-section="about"
+                    class="admin-only-btn hidden px-4 py-2.5 rounded-xl bg-sapphire text-champagne border border-royalGold text-xs font-extrabold items-center gap-2 min-h-[44px]">
+                <i class="fa-solid fa-pen text-royalGold"></i>
+                <span data-i18n="btn_edit">Edit About</span>
+            </button>
+        </div>
+
+        <div class="rounded-3xl bg-gradient-to-br from-white via-ivory to-alabaster border-2 border-royalGold/45 p-6 sm:p-8 gold-border-glow space-y-4">
+            <div id="about-image-slot"></div>
+            <p id="about-main-p1" data-i18n="about_main_p1" class="text-sm sm:text-base text-sapphire font-medium leading-relaxed">
+                FARIS Tours and Travels is dedicated to premium Umrah packages, visa services, tourist packages, flight tickets, special accommodations, and welcoming hospitality. We primarily organize complete Umrah packages with care, clarity, and dependable service.
+            </p>
+            <p id="about-main-p2" data-i18n="about_main_p2" class="text-sm text-slate-700 leading-relaxed">
+                Whether you are reaching out from Saudi Arabia (+966544672997) or India (+917025443638), our team assists you directly via call, WhatsApp, email, Instagram, and live location.
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. UMRAH SERVICE & VISA SERVICE HIGHLIGHTS SECTION -->
+    <section id="highlights" class="bg-gradient-to-b from-alabaster via-ivory to-alabaster border-y border-royalGold/30 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8">
+            <div class="flex flex-wrap items-end justify-between gap-4 border-b border-royalGold/30 pb-4">
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-emeraldLux/15 text-emeraldLux text-xs font-extrabold uppercase tracking-wider" data-i18n="hl_kicker">Highlights</span>
+                    <h2 data-i18n="hl_section_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                        Umrah Service and Visa Service Highlights
+                    </h2>
+                </div>
+                <button type="button" id="open-hl-modal-btn"
+                        class="admin-only-btn hidden px-4 py-2.5 rounded-xl bg-sapphire text-champagne border border-royalGold text-xs font-extrabold items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-pen-to-square text-royalGold"></i>
+                    <span data-i18n="btn_edit_hl">Edit Highlights</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+                <!-- UMRAH SERVICE HIGHLIGHT -->
+                <article class="rounded-3xl bg-gradient-to-br from-sapphire via-sapphireLight to-emeraldLux text-ivory p-6 sm:p-8 border-2 border-royalGold/60 gold-border-glow flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <span class="px-3.5 py-1.5 rounded-full bg-royalGold text-sapphire font-extrabold text-xs inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-kaaba"></i>
+                            <span data-i18n="umrah_hl_badge">MAIN HIGHLIGHTS • UMRAH SERVICE</span>
+                        </span>
+                        <h3 id="hl-umrah-title" data-i18n="umrah_hl_title" class="text-2xl sm:text-3xl font-extrabold text-champagne">
+                            Umrah Service — Our Primary Specialty
+                        </h3>
+                        <p id="hl-umrah-desc" data-i18n="umrah_hl_desc" class="text-sm text-slate-100 leading-relaxed">
+                            We organize complete Umrah packages with comfortable hotel stays, smooth transport, guided Ziyarat, and attentive support so pilgrims can focus on worship with peace of mind.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-champagne">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-royalGold"></i><span id="hl-umrah-pt1" data-i18n="umrah_pt1">Comfortable stays &amp; organized Umrah package schedules</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-royalGold"></i><span id="hl-umrah-pt2" data-i18n="umrah_pt2">Group, family &amp; individual Umrah package coordination</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-royalGold"></i><span id="hl-umrah-pt3" data-i18n="umrah_pt3">Reliable assistance from departure to return</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 gap-2.5" dir="ltr">
+                        <button type="button" data-phone-sheet="966544672997" class="py-3 px-4 rounded-2xl bg-royalGold hover:bg-champagne text-sapphire font-extrabold text-xs text-center flex items-center justify-center gap-2 min-h-[46px]">
+                            <i class="fa-solid fa-phone"></i><span>+966544672997</span><i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                        <button type="button" data-phone-sheet="917025443638" class="py-3 px-4 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-extrabold text-xs text-center border border-royalGold/40 flex items-center justify-center gap-2 min-h-[46px]">
+                            <i class="fa-solid fa-phone-volume text-emerald-300"></i><span>+917025443638</span><i class="fa-brands fa-whatsapp text-emerald-300"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- MAIN HIGHLIGHTS • VISA SERVICE -->
+                <article class="rounded-3xl bg-gradient-to-br from-white via-ivory to-champagne/25 p-6 sm:p-8 border-2 border-royalGold/60 gold-border-glow flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <span class="px-3.5 py-1.5 rounded-full bg-sapphire text-champagne font-extrabold text-xs inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-passport text-royalGold"></i>
+                            <span data-i18n="visa_hl_badge">MAIN HIGHLIGHTS • VISA SERVICE</span>
+                        </span>
+                        <h3 id="hl-visa-title" data-i18n="visa_hl_title" class="text-2xl sm:text-3xl font-extrabold text-sapphire">
+                            Visa Service — Clear &amp; Timely Processing
+                        </h3>
+                        <p id="hl-visa-desc" data-i18n="visa_hl_desc" class="text-sm text-slate-700 leading-relaxed">
+                            Our visa service team guides travelers through Umrah visas, visit/tourist visas, and travel documentation with clear steps, document checks, and responsive follow-up.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-sapphire font-semibold">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emeraldLux"></i><span id="hl-visa-pt1" data-i18n="visa_pt1">Umrah visa, tourist/visit visa &amp; travel guidance</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emeraldLux"></i><span id="hl-visa-pt2" data-i18n="visa_pt2">Document checklist review &amp; smooth application support</span></li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emeraldLux"></i><span id="hl-visa-pt3" data-i18n="visa_pt3">Direct support via KSA &amp; India numbers and email</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-royalGold/30 grid grid-cols-1 sm:grid-cols-2 gap-2.5" dir="ltr">
+                        <button type="button" data-phone-sheet="966544672997" class="py-3 px-4 rounded-2xl bg-sapphire hover:bg-sapphireLight text-champagne font-extrabold text-xs text-center flex items-center justify-center gap-2 min-h-[46px]">
+                            <i class="fa-solid fa-phone text-royalGold"></i><span>+966544672997</span>
+                        </button>
+                        <button type="button" data-phone-sheet="917025443638" class="py-3 px-4 rounded-2xl bg-emeraldLux hover:bg-emerald-700 text-white font-extrabold text-xs text-center flex items-center justify-center gap-2 min-h-[46px]">
+                            <i class="fa-solid fa-phone-volume"></i><span>+917025443638</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LATEST UPDATES AND SPECIAL ACCOMMODATIONS (WITH ADMIN-ONLY IMAGE + SIZE OPTION) -->
+    <section id="updates" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-royalGold/30 pb-4">
+            <div>
+                <span class="px-3 py-1 rounded-full bg-royalGold/20 text-sapphire text-xs font-extrabold uppercase tracking-wider" data-i18n="upd_kicker">Announcements &amp; Stays</span>
+                <h2 data-i18n="upd_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                    Latest Updates and Special Accommodations
+                </h2>
+            </div>
+            <button type="button" id="open-update-modal-btn"
+                    class="admin-only-btn hidden px-4 py-2.5 rounded-xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-xs shadow-md items-center gap-2 min-h-[44px]">
+                <i class="fa-solid fa-plus-circle"></i>
+                <span data-i18n="btn_add_update">Add Update / Accommodation</span>
+            </button>
+        </div>
+
+        <div id="updates-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 4. TICKET PRICE AND TOURIST PACKAGE AND CATEGORIES (3-COLUMN LAYOUT + ADMIN-ONLY IMAGE & SIZE) -->
+    <section id="tickets" class="bg-gradient-to-b from-alabaster via-ivory to-alabaster border-y border-royalGold/30 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-royalGold/30 pb-4">
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-emeraldLux/15 text-emeraldLux text-xs font-extrabold uppercase tracking-wider" data-i18n="tkt_kicker">Fares, Tours &amp; Categories</span>
+                    <h2 data-i18n="tkt_section_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                        Ticket Price, Tourist Package &amp; Categories
+                    </h2>
+                </div>
+
+                <!-- Admin Controls -->
+                <div class="admin-only-btn hidden flex-wrap items-center gap-2.5">
+                    <button type="button" id="open-category-modal-btn"
+                            class="px-4 py-2.5 rounded-xl bg-sapphire hover:bg-sapphireLight text-champagne border border-royalGold font-extrabold text-xs shadow flex items-center gap-2 min-h-[44px]">
+                        <i class="fa-solid fa-folder-plus text-royalGold"></i>
+                        <span data-i18n="btn_add_cat">+ Categories</span>
+                    </button>
+                    <button type="button" id="open-package-modal-btn"
+                            class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-royalGold to-champagne hover:brightness-105 text-sapphire font-extrabold text-xs shadow-md flex items-center gap-2 min-h-[44px]">
+                        <i class="fa-solid fa-plus"></i>
+                        <span data-i18n="btn_add_item">+ Ticket Price / Tourist Package</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3 Main Columns: 1. Ticket Price | 2. Tourist Package | 3. Categories -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-start">
+                <!-- COLUMN 1: TICKET PRICE -->
+                <div class="rounded-3xl bg-gradient-to-br from-white via-ivory to-alabaster border-2 border-royalGold/50 p-5 sm:p-6 gold-border-glow space-y-4">
+                    <div class="flex items-center justify-between border-b border-royalGold/25 pb-3">
+                        <h3 data-i18n="col_ticket_price" class="text-lg font-extrabold text-sapphire flex items-center gap-2">
+                            <i class="fa-solid fa-ticket text-royalGold"></i>
+                            <span>Ticket Price</span>
+                        </h3>
+                        <button type="button" data-quick-add-type="ticket"
+                                class="admin-only-btn hidden px-2.5 py-1.5 rounded-lg bg-sapphire text-champagne text-xs font-bold min-h-[34px]">
+                            + Edit / Add
+                        </button>
+                    </div>
+                    <div id="col-tickets-list" class="space-y-3.5"></div>
+                </div>
+
+                <!-- COLUMN 2: TOURIST PACKAGE -->
+                <div class="rounded-3xl bg-gradient-to-br from-white via-ivory to-champagne/20 border-2 border-royalGold/50 p-5 sm:p-6 gold-border-glow space-y-4">
+                    <div class="flex items-center justify-between border-b border-royalGold/25 pb-3">
+                        <h3 data-i18n="col_tourist_pkg" class="text-lg font-extrabold text-sapphire flex items-center gap-2">
+                            <i class="fa-solid fa-earth-asia text-emeraldLux"></i>
+                            <span>Tourist Package</span>
+                        </h3>
+                        <button type="button" data-quick-add-type="tourist"
+                                class="admin-only-btn hidden px-2.5 py-1.5 rounded-lg bg-emeraldLux text-white text-xs font-bold min-h-[34px]">
+                            + Add
+                        </button>
+                    </div>
+                    <div id="col-tourist-list" class="space-y-3.5"></div>
+                </div>
+
+                <!-- COLUMN 3: CATEGORIES -->
+                <div class="rounded-3xl bg-gradient-to-br from-sapphire to-sapphireLight text-ivory border-2 border-royalGold/60 p-5 sm:p-6 gold-border-glow space-y-4">
+                    <div class="flex items-center justify-between border-b border-white/15 pb-3">
+                        <h3 data-i18n="col_categories" class="text-lg font-extrabold text-champagne flex items-center gap-2">
+                            <i class="fa-solid fa-layer-group text-royalGold"></i>
+                            <span>Categories</span>
+                        </h3>
+                        <button type="button" id="open-category-modal-btn-col"
+                                class="admin-only-btn hidden px-2.5 py-1.5 rounded-lg bg-royalGold text-sapphire text-xs font-extrabold min-h-[34px]">
+                            + Add
+                        </button>
+                    </div>
+                    <div id="col-categories-list" class="space-y-2.5"></div>
+                    <div id="category-filtered-preview" class="pt-3 border-t border-white/15 space-y-2.5"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. WEEKLY FOOD MENUS (MONDAY TO SUNDAY IN ORDER) -->
+    <section id="food-menu" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 border-b border-royalGold/30 pb-4">
+            <div>
+                <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-800 text-xs font-extrabold uppercase tracking-wider" data-i18n="food_kicker">Monday – Sunday</span>
+                <h2 data-i18n="food_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                    Weekly Food Menus (Monday – Sunday)
+                </h2>
+            </div>
+            <button type="button" id="open-menu-edit-modal-btn"
+                    class="admin-only-btn hidden px-4 py-2.5 rounded-xl bg-sapphire text-champagne border border-royalGold text-xs font-extrabold items-center gap-2 min-h-[44px]">
+                <i class="fa-solid fa-utensils text-royalGold"></i>
+                <span data-i18n="btn_edit_menu">Edit Food Menu</span>
+            </button>
+        </div>
+
+        <div id="food-day-tabs" class="flex items-center gap-2 overflow-x-auto pb-2"></div>
+        <div id="food-meals-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 6. FOREIGN TOURIST AND TRAVELS (SECOND ABOUT SECTION + ADMIN-ONLY IMAGE & SIZE) -->
+    <section id="foreign-travel" class="lux-hero-bg text-ivory py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-royalGold/30 pb-4">
+                <div>
+                    <span class="px-3 py-1 rounded-full bg-royalGold/20 text-champagne text-xs font-extrabold uppercase tracking-wider" data-i18n="ft_kicker">Global &amp; Inbound</span>
+                    <h2 data-i18n="ft_title" class="text-2xl sm:text-4xl font-extrabold text-champagne mt-2">
+                        Foreign Tourist and Travels
+                    </h2>
+                </div>
+                <button type="button" id="open-foreign-about-btn"
+                        class="admin-only-btn hidden px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-champagne border border-royalGold/50 text-xs font-extrabold items-center gap-2 min-h-[44px]">
+                    <i class="fa-solid fa-pen"></i>
+                    <span data-i18n="btn_edit_ft">Edit Section</span>
+                </button>
+            </div>
+
+            <div class="rounded-3xl bg-sapphireLight/90 border border-royalGold/50 p-6 sm:p-8 space-y-4 shadow-2xl">
+                <div id="foreign-image-slot"></div>
+                <p id="foreign-about-p1" data-i18n="ft_p1" class="text-sm sm:text-base text-slate-100 leading-relaxed">
+                    Foreign Tourist and Travels supports international visitors and cross-border travelers with tailored itineraries, accommodation coordination, visa guidance, and seamless local assistance.
+                </p>
+                <p id="foreign-about-p2" data-i18n="ft_p2" class="text-sm text-champagne/90 leading-relaxed">
+                    Connect with us directly for international travel inquiries, tourist packages, and live location assistance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CUSTOMER REVIEW SECTION -->
+    <section id="reviews" class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-8">
+        <div class="border-b border-royalGold/30 pb-4">
+            <span class="px-3 py-1 rounded-full bg-royalGold/20 text-sapphire text-xs font-extrabold uppercase tracking-wider" data-i18n="rev_kicker">Testimonials</span>
+            <h2 data-i18n="rev_title" class="text-2xl sm:text-4xl font-extrabold text-sapphire mt-2">
+                Customer Reviews
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <form id="review-form" class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-sapphire to-sapphireLight text-ivory p-6 border-2 border-royalGold/60 gold-border-glow space-y-4">
+                <h3 data-i18n="rev_form_title" class="text-lg font-extrabold text-champagne flex items-center gap-2">
+                    <i class="fa-solid fa-pen-fancy text-royalGold"></i>
+                    <span>Submit Your Review</span>
+                </h3>
+                <div>
+                    <label for="rev-name" data-i18n="lbl_name" class="block text-xs font-bold text-champagne mb-1">Name *</label>
+                    <input type="text" id="rev-name" required placeholder="Your name"
+                           class="w-full px-4 py-3 rounded-xl border border-royalGold/40 bg-white text-sapphire focus:border-royalGold focus:outline-none text-sm min-h-[44px]">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="rev-service" data-i18n="lbl_service" class="block text-xs font-bold text-champagne mb-1">Service *</label>
+                        <select id="rev-service" class="w-full px-3.5 py-3 rounded-xl border border-royalGold/40 bg-white text-sapphire focus:border-royalGold focus:outline-none text-sm min-h-[44px]">
+                            <option value="Umrah Package">Umrah Package</option>
+                            <option value="Visa Service">Visa Service</option>
+                            <option value="Ticket Price">Ticket Price</option>
+                            <option value="Tourist Package">Tourist Package</option>
+                            <option value="Special Accommodation">Special Accommodation</option>
+                            <option value="Weekly Food Menu">Weekly Food Menu</option>
+                            <option value="Foreign Tourist & Travels">Foreign Tourist &amp; Travels</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="rev-rating" data-i18n="lbl_rating" class="block text-xs font-bold text-champagne mb-1">Rating *</label>
+                        <select id="rev-rating" class="w-full px-3.5 py-3 rounded-xl border border-royalGold/40 bg-white text-sapphire focus:border-royalGold focus:outline-none text-sm min-h-[44px]">
+                            <option value="5">★★★★★ (5)</option>
+                            <option value="4">★★★★☆ (4)</option>
+                            <option value="3">★★★☆☆ (3)</option>
+                            <option value="2">★★☆☆☆ (2)</option>
+                            <option value="1">★☆☆☆☆ (1)</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="rev-experience" data-i18n="lbl_experience" class="block text-xs font-bold text-champagne mb-1">Review Experience *</label>
+                    <textarea id="rev-experience" rows="3" required placeholder="Share your review experience..."
+                              class="w-full px-4 py-3 rounded-xl border border-royalGold/40 bg-white text-sapphire focus:border-royalGold focus:outline-none text-sm"></textarea>
+                </div>
+                <button type="submit" data-i18n="btn_submit_rev"
+                        class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne hover:brightness-105 active:scale-[0.98] text-sapphire font-extrabold text-sm shadow-md transition min-h-[48px]">
+                    Submit Review
+                </button>
+            </form>
+
+            <div id="reviews-list" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER WITH DIRECT LOCATION, INSTAGRAM, EMAIL, CALL & WHATSAPP -->
+    <footer id="location" class="bg-sapphire text-ivory border-t-4 border-royalGold pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="rounded-2xl bg-sapphireLight border border-royalGold/40 p-6 space-y-2.5">
+                    <div class="font-display font-extrabold text-lg text-champagne">FARIS Tours and Travels</div>
+                    <p data-i18n="footer_desc" class="text-xs text-slate-200 leading-relaxed">
+                        Premium Umrah packages, visa services, tourist packages, flight tickets, special accommodations &amp; weekly food menus.
+                    </p>
+                </div>
+
+                <div class="rounded-2xl bg-sapphireLight border border-royalGold/40 p-6 space-y-2.5" dir="ltr">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-royalGold">Phone &amp; WhatsApp</div>
+                    <button type="button" data-phone-sheet="966544672997" class="w-full text-left flex items-center justify-between text-sm font-bold text-white hover:text-champagne py-1.5 min-h-[40px]">
+                        <span><i class="fa-solid fa-phone text-royalGold mr-2"></i>+966544672997</span>
+                        <span class="text-xs text-emerald-300"><i class="fa-brands fa-whatsapp"></i> Call / WA</span>
+                    </button>
+                    <button type="button" data-phone-sheet="917025443638" class="w-full text-left flex items-center justify-between text-sm font-bold text-white hover:text-champagne py-1.5 min-h-[40px]">
+                        <span><i class="fa-solid fa-phone-volume text-emerald-300 mr-2"></i>+917025443638</span>
+                        <span class="text-xs text-emerald-300"><i class="fa-brands fa-whatsapp"></i> Call / WA</span>
+                    </button>
+                    <a href="mailto:fadilshahulm@gmail.com" class="flex items-center gap-2 text-xs font-semibold text-champagne hover:underline py-1.5 min-h-[40px]">
+                        <i class="fa-solid fa-envelope text-royalGold"></i>
+                        <span>fadilshahulm@gmail.com</span>
+                    </a>
+                </div>
+
+                <div class="rounded-2xl bg-sapphireLight border border-royalGold/40 p-6 space-y-2.5">
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-royalGold" data-i18n="footer_links">Location &amp; Instagram</div>
+                    <a href="https://maps.app.goo.gl/D35adqW7wdWEdc7b7?g_st=awb" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 px-4 rounded-xl bg-emeraldLux hover:bg-emerald-700 text-white font-extrabold text-xs flex items-center justify-center gap-2 transition min-h-[44px]">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span data-i18n="btn_loc">Live Location</span>
+                    </a>
+                    <a href="https://www.instagram.com/faristoursandtravels?hvrq=MXhoY3VvbGRsNDI2cQ==" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 px-4 rounded-xl insta-lux-grad hover:opacity-95 text-white font-extrabold text-xs flex items-center justify-center gap-2 transition min-h-[44px]">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                        <span data-i18n="btn_insta">Instagram Page</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+                <span>&copy; <span id="footer-year"></span> FARIS Tours and Travels.</span>
+                <button type="button" data-open-admin-modal class="text-champagne hover:text-royalGold font-bold inline-flex items-center gap-1.5 py-1">
+                    <i class="fa-solid fa-crown text-royalGold"></i>
+                    <span data-i18n="admin_login_cta">Admin Login</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE QUICK ACTION BAR -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-sapphire/95 backdrop-blur-md border-t border-royalGold/40 px-2 py-2 shadow-2xl" dir="ltr">
+        <div class="grid grid-cols-4 gap-1.5 text-center text-[11px] font-extrabold">
+            <button type="button" data-phone-sheet="966544672997" class="py-2 px-1 rounded-xl bg-gradient-to-r from-royalGold to-champagne text-sapphire flex flex-col items-center justify-center gap-0.5 min-h-[46px]">
+                <i class="fa-solid fa-phone text-xs"></i>
+                <span>+966</span>
+            </button>
+            <button type="button" data-phone-sheet="917025443638" class="py-2 px-1 rounded-xl bg-waGreen text-white flex flex-col items-center justify-center gap-0.5 min-h-[46px]">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>+91</span>
+            </button>
+            <a href="https://maps.app.goo.gl/D35adqW7wdWEdc7b7?g_st=awb" target="_blank" rel="noopener noreferrer" class="py-2 px-1 rounded-xl bg-emeraldLux text-white flex flex-col items-center justify-center gap-0.5 min-h-[46px]">
+                <i class="fa-solid fa-location-dot text-xs"></i>
+                <span>Location</span>
+            </a>
+            <a href="https://www.instagram.com/faristoursandtravels?hvrq=MXhoY3VvbGRsNDI2cQ==" target="_blank" rel="noopener noreferrer" class="py-2 px-1 rounded-xl insta-lux-grad text-white flex flex-col items-center justify-center gap-0.5 min-h-[46px]">
+                <i class="fa-brands fa-instagram text-xs"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== MODALS ==================== -->
+
+    <!-- Phone Call / WhatsApp Modal -->
+    <div id="phone-choice-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-6 border-2 border-royalGold shadow-2xl space-y-4 relative" dir="ltr">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="text-center space-y-1">
+                <div class="text-xs font-bold uppercase text-slate-500">Select Action</div>
+                <div id="phone-sheet-number-display" class="text-xl font-extrabold text-sapphire"></div>
+            </div>
+            <div class="space-y-2.5">
+                <a id="phone-sheet-call-link" href="#" class="w-full py-3.5 px-4 rounded-2xl bg-sapphire hover:bg-sapphireLight text-champagne font-extrabold text-sm flex items-center justify-center gap-2.5 min-h-[48px]">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+                <a id="phone-sheet-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-2xl bg-waGreen hover:bg-green-700 text-white font-extrabold text-sm flex items-center justify-center gap-2.5 min-h-[48px]">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Open WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Login Modal -->
+    <div id="admin-login-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-5 relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-sapphire text-royalGold flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-extrabold text-sapphire">Admin Login</h3>
+                    <p class="text-xs text-slate-500">Admin access only</p>
+                </div>
+            </div>
+            <form id="admin-login-form" class="space-y-4">
+                <div>
+                    <label for="admin-username" class="block text-xs font-bold text-sapphire mb-1">Admin ID</label>
+                    <input type="text" id="admin-username" required autocomplete="username" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalGold focus:outline-none text-sm min-h-[44px]">
+                </div>
+                <div>
+                    <label for="admin-password" class="block text-xs font-bold text-sapphire mb-1">Password</label>
+                    <input type="password" id="admin-password" required autocomplete="current-password" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-royalGold focus:outline-none text-sm min-h-[44px]">
+                </div>
+                <p id="admin-login-error" class="hidden text-xs font-bold text-red-600 bg-red-50 px-3 py-2 rounded-xl border border-red-200">
+                    Invalid Admin ID or Password.
+                </p>
+                <button type="submit" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-sm shadow-lg min-h-[48px]">
+                    Login as Admin
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add / Edit Ticket Price or Tourist Package Modal (WITH ADMIN IMAGE + SIZE SELECTOR) -->
+    <div id="package-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 id="pkg-modal-title" class="text-xl font-extrabold text-sapphire">Add / Edit Ticket Price or Tourist Package</h3>
+            <form id="package-form" class="space-y-3.5">
+                <input type="hidden" id="pkg-edit-id">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="pkg-column-type" class="block text-xs font-bold text-sapphire mb-1">Column Type *</label>
+                        <select id="pkg-column-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white min-h-[44px]">
+                            <option value="ticket">Ticket Price</option>
+                            <option value="tourist">Tourist Package</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="pkg-category" class="block text-xs font-bold text-sapphire mb-1">Category *</label>
+                        <select id="pkg-category" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white min-h-[44px]"></select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="pkg-title" class="block text-xs font-bold text-sapphire mb-1">Title *</label>
+                        <input type="text" id="pkg-title" required placeholder="e.g. Jeddah - Kochi Ticket / Dubai Tour" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm min-h-[44px]">
+                    </div>
+                    <div>
+                        <label for="pkg-price" class="block text-xs font-bold text-sapphire mb-1">Price *</label>
+                        <input type="text" id="pkg-price" required placeholder="e.g. SAR 650 / ₹14,500" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm min-h-[44px]">
+                    </div>
+                </div>
+                <div>
+                    <label for="pkg-desc" class="block text-xs font-bold text-sapphire mb-1">Details *</label>
+                    <textarea id="pkg-desc" rows="2" required placeholder="Package or ticket details..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <!-- Admin-Only Image Upload & Size Selector -->
+                <div class="rounded-2xl bg-alabaster border border-royalGold/40 p-4 space-y-3">
+                    <div class="text-xs font-extrabold text-sapphire flex items-center gap-1.5">
+                        <i class="fa-solid fa-image text-royalGold"></i>
+                        <span>Admin Image &amp; Size Option (Visible to all visitors)</span>
+                    </div>
+                    <input type="file" id="pkg-img-file" accept="image/*" class="block w-full text-xs text-sapphire file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-sapphire file:text-champagne cursor-pointer">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div>
+                            <label for="pkg-img-size" class="block text-[11px] font-bold text-slate-600 mb-1">Image Size</label>
+                            <select id="pkg-img-size" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-white min-h-[40px]">
+                                <option value="h-32">Small (128px)</option>
+                                <option value="h-44" selected>Medium (176px)</option>
+                                <option value="h-60">Large (240px)</option>
+                                <option value="h-72">Extra Large (288px)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pkg-img-fit" class="block text-[11px] font-bold text-slate-600 mb-1">Image Display</label>
+                            <select id="pkg-img-fit" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-white min-h-[40px]">
+                                <option value="object-cover" selected>Full Fill (Cover)</option>
+                                <option value="object-contain">Full Image (Contain)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="pkg-img-preview-wrap" class="hidden relative rounded-xl overflow-hidden border border-royalGold/40 bg-white">
+                        <img id="pkg-img-preview" src="" alt="Preview" class="w-full h-44 object-cover">
+                        <button type="button" id="pkg-remove-img-btn" class="absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-red-600 text-white text-xs font-bold">Remove Image</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-sm shadow-lg min-h-[48px]">
+                    Save
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add / Manage Categories Modal -->
+    <div id="category-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-xl font-extrabold text-sapphire">Add Category</h3>
+            <form id="category-form" class="space-y-3">
+                <div>
+                    <label for="cat-name" class="block text-xs font-bold text-sapphire mb-1">Category Name *</label>
+                    <input type="text" id="cat-name" required placeholder="e.g. Umrah Package, Visa, Tourist Package" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm min-h-[44px]">
+                </div>
+                <div>
+                    <label for="cat-icon" class="block text-xs font-bold text-sapphire mb-1">Icon Emoji</label>
+                    <input type="text" id="cat-icon" value="✈️" maxlength="6" class="w-24 px-3 py-2 rounded-xl border border-slate-300 text-center text-lg min-h-[44px]">
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-sapphire text-champagne font-extrabold text-sm shadow min-h-[48px]">
+                    Add Category
+                </button>
+            </form>
+            <div class="pt-3 border-t border-slate-200 flex flex-wrap gap-2" id="cat-manage-list"></div>
+        </div>
+    </div>
+
+    <!-- Add Update / Special Accommodation Modal (WITH ADMIN IMAGE + SIZE SELECTOR) -->
+    <div id="update-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-xl font-extrabold text-sapphire">Add Update / Special Accommodation</h3>
+            <form id="update-form" class="space-y-3">
+                <div>
+                    <label for="upd-type" class="block text-xs font-bold text-sapphire mb-1">Type</label>
+                    <select id="upd-type" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white min-h-[44px]">
+                        <option value="Latest Update">Latest Update</option>
+                        <option value="Special Accommodation">Special Accommodation</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="upd-title" class="block text-xs font-bold text-sapphire mb-1">Title *</label>
+                    <input type="text" id="upd-title" required placeholder="Headline or hotel/stay name..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm min-h-[44px]">
+                </div>
+                <div>
+                    <label for="upd-desc" class="block text-xs font-bold text-sapphire mb-1">Details *</label>
+                    <textarea id="upd-desc" rows="2" required placeholder="Details..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <!-- Admin-Only Image Upload & Size Selector -->
+                <div class="rounded-2xl bg-alabaster border border-royalGold/40 p-3.5 space-y-2.5">
+                    <div class="text-xs font-extrabold text-sapphire flex items-center gap-1.5">
+                        <i class="fa-solid fa-image text-royalGold"></i>
+                        <span>Admin Image &amp; Size Option</span>
+                    </div>
+                    <input type="file" id="upd-img-file" accept="image/*" class="block w-full text-xs text-sapphire file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-sapphire file:text-champagne cursor-pointer">
+                    <div>
+                        <label for="upd-img-size" class="block text-[11px] font-bold text-slate-600 mb-1">Image Size</label>
+                        <select id="upd-img-size" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-white min-h-[40px]">
+                            <option value="h-36">Small (144px)</option>
+                            <option value="h-48" selected>Medium (192px)</option>
+                            <option value="h-64">Large (256px)</option>
+                        </select>
+                    </div>
+                    <div id="upd-img-preview-wrap" class="hidden relative rounded-xl overflow-hidden border border-royalGold/40">
+                        <img id="upd-img-preview" src="" alt="Preview" class="w-full h-44 object-cover">
+                        <button type="button" id="upd-remove-img-btn" class="absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-red-600 text-white text-xs font-bold">Remove Image</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-sm shadow min-h-[48px]">
+                    Publish
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Highlights Modal -->
+    <div id="hl-edit-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-xl font-extrabold text-sapphire">Edit Umrah &amp; Visa Highlights</h3>
+            <form id="hl-edit-form" class="space-y-3">
+                <div class="p-3 rounded-2xl bg-alabaster space-y-2">
+                    <div class="text-xs font-extrabold text-sapphire">Umrah Service</div>
+                    <input type="text" id="hl-u-title" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm">
+                    <textarea id="hl-u-desc" rows="2" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <div class="p-3 rounded-2xl bg-alabaster space-y-2">
+                    <div class="text-xs font-extrabold text-sapphire">Visa Service</div>
+                    <input type="text" id="hl-v-title" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm">
+                    <textarea id="hl-v-desc" rows="2" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-sapphire text-champagne font-extrabold text-sm shadow min-h-[48px]">
+                    Save Highlights
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Weekly Food Menu Modal -->
+    <div id="menu-edit-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-xl font-extrabold text-sapphire">Edit Weekly Food Menu</h3>
+            <form id="menu-edit-form" class="space-y-3">
+                <div>
+                    <label for="menu-day-select" class="block text-xs font-bold text-sapphire mb-1">Day (Monday – Sunday)</label>
+                    <select id="menu-day-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white min-h-[44px]">
+                        <option value="mon">Monday (തിങ്കൾ)</option>
+                        <option value="tue">Tuesday (ചൊവ്വ)</option>
+                        <option value="wed">Wednesday (ബുധൻ)</option>
+                        <option value="thu">Thursday (വ്യാഴം)</option>
+                        <option value="fri">Friday (വെള്ളി)</option>
+                        <option value="sat">Saturday (ശനി)</option>
+                        <option value="sun">Sunday (ഞായർ)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="menu-b-input" class="block text-xs font-bold text-sapphire mb-1">Breakfast</label>
+                    <textarea id="menu-b-input" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <div>
+                    <label for="menu-l-input" class="block text-xs font-bold text-sapphire mb-1">Lunch</label>
+                    <textarea id="menu-l-input" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <div>
+                    <label for="menu-d-input" class="block text-xs font-bold text-sapphire mb-1">Dinner</label>
+                    <textarea id="menu-d-input" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-royalGold to-champagne text-sapphire font-extrabold text-sm shadow min-h-[48px]">
+                    Save Day Menu
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit About / Foreign Tourist Modal (WITH ADMIN IMAGE + SIZE SELECTOR) -->
+    <div id="text-edit-modal" class="modal-backdrop hidden fixed inset-0 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 border-2 border-royalGold shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto relative">
+            <button type="button" data-close-modal aria-label="Close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 text-sapphire font-bold flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 id="text-modal-title" class="text-xl font-extrabold text-sapphire">Edit Section</h3>
+            <form id="text-edit-form" class="space-y-3">
+                <input type="hidden" id="text-modal-target">
+                <div>
+                    <label for="text-p1" class="block text-xs font-bold text-sapphire mb-1">Paragraph 1</label>
+                    <textarea id="text-p1" rows="3" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+                <div>
+                    <label for="text-p2" class="block text-xs font-bold text-sapphire mb-1">Paragraph 2</label>
+                    <textarea id="text-p2" rows="3" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+                </div>
+
+                <!-- Admin-Only Image Upload & Size Selector -->
+                <div class="rounded-2xl bg-alabaster border border-royalGold/40 p-3.5 space-y-2.5">
+                    <div class="text-xs font-extrabold text-sapphire flex items-center gap-1.5">
+                        <i class="fa-solid fa-image text-royalGold"></i>
+                        <span>Admin Section Image &amp; Size Option</span>
+                    </div>
+                    <input type="file" id="text-img-file" accept="image/*" class="block w-full text-xs text-sapphire file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-sapphire file:text-champagne cursor-pointer">
+                    <div>
+                        <label for="text-img-size" class="block text-[11px] font-bold text-slate-600 mb-1">Image Size</label>
+                        <select id="text-img-size" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-white min-h-[40px]">
+                            <option value="h-44">Small (176px)</option>
+                            <option value="h-60" selected>Medium (240px)</option>
+                            <option value="h-80">Large (320px)</option>
+                        </select>
+                    </div>
+                    <div id="text-img-preview-wrap" class="hidden relative rounded-xl overflow-hidden border border-royalGold/40">
+                        <img id="text-img-preview" src="" alt="Preview" class="w-full h-44 object-cover">
+                        <button type="button" id="text-remove-img-btn" class="absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-red-600 text-white text-xs font-bold">Remove Image</button>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-2xl bg-sapphire text-champagne font-extrabold text-sm shadow min-h-[48px]">
+                    Save
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const ADMIN_ID = 'faristoursandtravels';
+            const ADMIN_PASS = '0544672997';
+
+            const KEYS = {
+                LANG: 'ftt_v2_lang',
+                ADMIN: 'ftt_v2_admin',
+                CATS: 'ftt_v2_cats',
+                ITEMS: 'ftt_v2_items',
+                UPDATES: 'ftt_v2_updates',
+                MENU: 'ftt_v2_menu',
+                HL: 'ftt_v2_hl',
+                ABOUT: 'ftt_v2_about',
+                FOREIGN: 'ftt_v2_foreign',
+                REVIEWS: 'ftt_v2_reviews'
+            };
+
+            const I18N = {
+                en: {
+                    top_live_loc: 'Location',
+                    brand_sub: 'Premium Umrah, Visa & Global Travel',
+                    admin_login_cta: 'Admin Login',
+                    logout_btn: 'Logout',
+                    nav_about: 'About',
+                    nav_umrah_visa: 'Umrah & Visa',
+                    nav_updates: 'Updates & Stay',
+                    nav_tickets: 'Ticket & Packages',
+                    nav_food: 'Weekly Menu',
+                    nav_foreign: 'Foreign Travel',
+                    nav_reviews: 'Reviews',
+                    nav_location: 'Location',
+                    admin_ribbon_title: 'Admin Mode Active',
+                    hero_badge: 'FARIS Tours and Travels • Premium Umrah, Visa & Global Travel',
+                    hero_sub: 'Premium Umrah Packages, Visa & Global Travel',
+                    hero_desc: 'Specializing primarily in complete, comfortable Umrah packages alongside visa assistance, tourist packages, flight tickets, special accommodations, and daily meals.',
+                    btn_insta: 'Instagram Page',
+                    btn_loc: 'Live Location',
+                    quick_desk: 'Direct Desk',
+                    open_map_card: 'Open Location in Google Maps',
+                    about_kicker: 'About Us',
+                    about_title: 'About FARIS Tours and Travels',
+                    btn_edit: 'Edit About',
+                    hl_kicker: 'Highlights',
+                    hl_section_title: 'Umrah Service and Visa Service Highlights',
+                    btn_edit_hl: 'Edit Highlights',
+                    umrah_hl_badge: 'MAIN HIGHLIGHTS • UMRAH SERVICE',
+                    visa_hl_badge: 'MAIN HIGHLIGHTS • VISA SERVICE',
+                    upd_kicker: 'Announcements & Stays',
+                    upd_title: 'Latest Updates and Special Accommodations',
+                    btn_add_update: 'Add Update / Accommodation',
+                    tkt_kicker: 'Fares, Tours & Categories',
+                    tkt_section_title: 'Ticket Price, Tourist Package & Categories',
+                    btn_add_cat: '+ Categories',
+                    btn_add_item: '+ Ticket Price / Tourist Package',
+                    col_ticket_price: 'Ticket Price',
+                    col_tourist_pkg: 'Tourist Package',
+                    col_categories: 'Categories',
+                    food_kicker: 'Monday – Sunday',
+                    food_title: 'Weekly Food Menus (Monday – Sunday)',
+                    btn_edit_menu: 'Edit Food Menu',
+                    ft_kicker: 'Global & Inbound',
+                    ft_title: 'Foreign Tourist and Travels',
+                    btn_edit_ft: 'Edit Section',
+                    rev_kicker: 'Testimonials',
+                    rev_title: 'Customer Reviews',
+                    rev_form_title: 'Submit Your Review',
+                    lbl_name: 'Name *',
+                    lbl_service: 'Service *',
+                    lbl_rating: 'Rating *',
+                    lbl_experience: 'Review Experience *',
+                    btn_submit_rev: 'Submit Review',
+                    footer_desc: 'Premium Umrah packages, visa services, tourist packages, flight tickets, special accommodations & weekly food menus.',
+                    footer_links: 'Location & Instagram'
+                },
+                ar: {
+                    top_live_loc: 'الموقع',
+                    brand_sub: 'خدمات العمرة والتأشيرات والسفر المتميزة',
+                    admin_login_cta: 'دخول الإدارة',
+                    logout_btn: 'خروج',
+                    nav_about: 'من نحن',
+                    nav_umrah_visa: 'العمرة والتأشيرات',
+                    nav_updates: 'التحديثات والإقامة',
+                    nav_tickets: 'التذاكر والباقات',
+                    nav_food: 'قائمة الطعام',
+                    nav_foreign: 'السياحة الدولية',
+                    nav_reviews: 'التقييمات',
+                    nav_location: 'الموقع',
+                    admin_ribbon_title: 'وضع الإدارة نشط',
+                    hero_badge: 'فارس للسياحة والسفر • العمرة والتأشيرات والسفر',
+                    hero_sub: 'باقات العمرة والتأشيرات والسفر المتميزة',
+                    hero_desc: 'نتميز بتقديم باقات العمرة المتكاملة والمريحة إلى جانب خدمات التأشيرات والباقات السياحية وتذاكر الطيران والإقامة الخاصة والوجبات اليومية.',
+                    btn_insta: 'صفحة إنستغرام',
+                    btn_loc: 'الموقع المباشر',
+                    quick_desk: 'تواصل مباشر',
+                    open_map_card: 'فتح الموقع في خرائط جوجل',
+                    about_kicker: 'عن الشركة',
+                    about_title: 'عن فارس للسياحة والسفر',
+                    btn_edit: 'تعديل من نحن',
+                    hl_kicker: 'أبرز الخدمات',
+                    hl_section_title: 'أبرز خدمات العمرة والتأشيرات',
+                    btn_edit_hl: 'تعديل أبرز الخدمات',
+                    umrah_hl_badge: 'أبرز الخدمات • خدمات العمرة',
+                    visa_hl_badge: 'أبرز الخدمات • خدمات التأشيرات',
+                    upd_kicker: 'المستجدات والإقامة',
+                    upd_title: 'أحدث التحديثات والإقامة الخاصة',
+                    btn_add_update: 'إضافة تحديث / إقامة',
+                    tkt_kicker: 'الأسعار والباقات والفئات',
+                    tkt_section_title: 'أسعار التذاكر والباقات السياحية والفئات',
+                    btn_add_cat: '+ الفئات',
+                    btn_add_item: '+ تذكرة / باقة سياحية',
+                    col_ticket_price: 'أسعار التذاكر',
+                    col_tourist_pkg: 'الباقات السياحية',
+                    col_categories: 'الفئات',
+                    food_kicker: 'الإثنين – الأحد',
+                    food_title: 'قائمة الطعام الأسبوعية (الإثنين – الأحد)',
+                    btn_edit_menu: 'تعديل قائمة الطعام',
+                    ft_kicker: 'السياحة والسفر',
+                    ft_title: 'السياحة والسفر الدولية',
+                    btn_edit_ft: 'تعديل القسم',
+                    rev_kicker: 'آراء العملاء',
+                    rev_title: 'تقييمات العملاء',
+                    rev_form_title: 'أرسل تقييمك',
+                    lbl_name: 'الاسم *',
+                    lbl_service: 'الخدمة *',
+                    lbl_rating: 'التقييم *',
+                    lbl_experience: 'تجربة التقييم *',
+                    btn_submit_rev: 'إرسال التقييم',
+                    footer_desc: 'باقات العمرة والتأشيرات والباقات السياحية وتذاكر الطيران والإقامة الخاصة وقائمة الطعام الأسبوعية.',
+                    footer_links: 'الموقع وإنستغرام'
+                },
+                hi: {
+                    top_live_loc: 'लोकेशन',
+                    brand_sub: 'प्रीमियम उमरा, वीज़ा और ग्लोबल ट्रैवल',
+                    admin_login_cta: 'एडमिन लॉगिन',
+                    logout_btn: 'लॉगआउट',
+                    nav_about: 'हमारे बारे में',
+                    nav_umrah_visa: 'उमरा और वीज़ा',
+                    nav_updates: 'अपडेट और स्टे',
+                    nav_tickets: 'टिकट और पैकेज',
+                    nav_food: 'साप्ताहिक मेनू',
+                    nav_foreign: 'फॉरेन ट्रैवल',
+                    nav_reviews: 'रिव्यू',
+                    nav_location: 'लोकेशन',
+                    admin_ribbon_title: 'एडमिन मोड सक्रिय',
+                    hero_badge: 'FARIS Tours and Travels • प्रीमियम उमरा, वीज़ा और ट्रैवल',
+                    hero_sub: 'प्रीमियम उमरा पैकेज, वीज़ा और ग्लोबल ट्रैवल',
+                    hero_desc: 'हम मुख्य रूप से संपूर्ण और आरामदायक उमरा पैकेज के साथ वीज़ा सेवा, टूरिस्ट पैकेज, फ्लाइट टिकट, विशेष आवास और दैनिक भोजन प्रदान करते हैं।',
+                    btn_insta: 'Instagram पेज',
+                    btn_loc: 'लाइव लोकेशन',
+                    quick_desk: 'सीधा संपर्क',
+                    open_map_card: 'Google Maps में लोकेशन खोलें',
+                    about_kicker: 'हमारे बारे में',
+                    about_title: 'FARIS Tours and Travels के बारे में',
+                    btn_edit: 'बदलाव करें',
+                    hl_kicker: 'मुख्य बातें',
+                    hl_section_title: 'उमरा सर्विस और वीज़ा सर्विस हाइलाइट्स',
+                    btn_edit_hl: 'हाइलाइट्स बदलें',
+                    umrah_hl_badge: 'मुख्य हाइलाइट्स • उमरा सर्विस',
+                    visa_hl_badge: 'मुख्य हाइलाइट्स • वीज़ा सर्विस',
+                    upd_kicker: 'अपडेट और आवास',
+                    upd_title: 'लेटेस्ट अपडेट्स और स्पेशल अकोमोडेशन',
+                    btn_add_update: 'अपडेट / आवास जोड़ें',
+                    tkt_kicker: 'किराया, पैकेज और कैटेगरी',
+                    tkt_section_title: 'टिकट प्राइस, टूरिस्ट पैकेज और कैटेगरी',
+                    btn_add_cat: '+ कैटेगरी',
+                    btn_add_item: '+ टिकट प्राइस / टूरिस्ट पैकेज',
+                    col_ticket_price: 'टिकट प्राइस',
+                    col_tourist_pkg: 'टूरिस्ट पैकेज',
+                    col_categories: 'कैटेगरी',
+                    food_kicker: 'सोमवार – रविवार',
+                    food_title: 'वीकली फ़ूड मेनू (सोमवार – रविवार)',
+                    btn_edit_menu: 'फ़ूड मेनू बदलें',
+                    ft_kicker: 'इंटरनेशनल ट्रैवल',
+                    ft_title: 'फॉरेन टूरिस्ट और ट्रैवल्स',
+                    btn_edit_ft: 'सेक्शन बदलें',
+                    rev_kicker: 'ग्राहक राय',
+                    rev_title: 'कस्टमर रिव्यू',
+                    rev_form_title: 'अपना रिव्यू दें',
+                    lbl_name: 'नाम *',
+                    lbl_service: 'सेवा *',
+                    lbl_rating: 'रेटिंग *',
+                    lbl_experience: 'रिव्यू अनुभव *',
+                    btn_submit_rev: 'रिव्यू सबमिट करें',
+                    footer_desc: 'प्रीमियम उमरा पैकेज, वीज़ा सेवा, टूरिस्ट पैकेज, फ्लाइट टिकट, विशेष आवास और साप्ताहिक भोजन मेनू।',
+                    footer_links: 'लोकेशन और Instagram'
+                },
+                ml: {
+                    top_live_loc: 'ലൊക്കേഷൻ',
+                    brand_sub: 'പ്രീമിയം ഉംറ, വിസ & ഗ്ലോബൽ ട്രാവൽ',
+                    admin_login_cta: 'അഡ്മിൻ ലോഗിൻ',
+                    logout_btn: 'ലോഗൗട്ട്',
+                    nav_about: 'എബൗട്ട്',
+                    nav_umrah_visa: 'ഉംറ & വിസ',
+                    nav_updates: 'അപ്ഡേറ്റുകൾ & സ്റ്റേ',
+                    nav_tickets: 'ടിക്കറ്റ് & പാക്കേജ്',
+                    nav_food: 'ഫുഡ് മെനു',
+                    nav_foreign: 'ഫോറിൻ ട്രാവൽ',
+                    nav_reviews: 'റിവ്യൂകൾ',
+                    nav_location: 'ലൊക്കേഷൻ',
+                    admin_ribbon_title: 'അഡ്മിൻ മോഡ് സജീവമാണ്',
+                    hero_badge: 'FARIS Tours and Travels • പ്രീമിയം ഉംറ, വിസ & ട്രാവൽ',
+                    hero_sub: 'പ്രീമിയം ഉംറ പാക്കേജുകൾ, വിസ & ഗ്ലോബൽ ട്രാവൽ',
+                    hero_desc: 'സമ്പൂർണ്ണവും സൗകര്യപ്രദവുമായ ഉംറ പാക്കേജുകൾക്കൊപ്പം വിസ സർവീസ്, ടൂറിസ്റ്റ് പാക്കേജുകൾ, ഫ്ലൈറ്റ് ടിക്കറ്റുകൾ, സ്പെഷ്യൽ അക്കമഡേഷൻ, ദിവസേനയുള്ള ഭക്ഷണം എന്നിവ ഞങ്ങൾ നൽകുന്നു.',
+                    btn_insta: 'Instagram പേജ്',
+                    btn_loc: 'ലൈവ് ലൊക്കേഷൻ',
+                    quick_desk: 'ഡയറക്ട് കോൺടാക്ട്',
+                    open_map_card: 'Google Maps-ൽ ലൊക്കേഷൻ തുറക്കുക',
+                    about_kicker: 'ഞങ്ങളെക്കുറിച്ച്',
+                    about_title: 'FARIS Tours and Travels — എബൗട്ട്',
+                    btn_edit: 'എഡിറ്റ് ചെയ്യുക',
+                    hl_kicker: 'ഹൈലൈറ്റുകൾ',
+                    hl_section_title: 'ഉംറ സർവീസ് ആൻഡ് വിസ സർവീസ് ഹൈലൈറ്റുകൾ',
+                    btn_edit_hl: 'ഹൈലൈറ്റുകൾ മാറ്റുക',
+                    umrah_hl_badge: 'പ്രധാന ഹൈലൈറ്റുകൾ • ഉംറ സർവീസ്',
+                    visa_hl_badge: 'പ്രധാന ഹൈലൈറ്റുകൾ • വിസ സർവീസ്',
+                    upd_kicker: 'അറിയിപ്പുകളും താമസവും',
+                    upd_title: 'ലേറ്റസ്റ്റ് അപ്ഡേറ്റ്സ് ആൻഡ് സ്പെഷ്യൽ അക്കമഡേഷൻസ്',
+                    btn_add_update: 'അപ്ഡേറ്റ് / അക്കമഡേഷൻ ചേർക്കുക',
+                    tkt_kicker: 'നിരക്കുകൾ, പാക്കേജുകൾ & കാറ്റഗറികൾ',
+                    tkt_section_title: 'ടിക്കറ്റ് പ്രൈസ്, ടൂറിസ്റ്റ് പാക്കേജ് ആൻഡ് കാറ്റഗറികൾ',
+                    btn_add_cat: '+ കാറ്റഗറികൾ',
+                    btn_add_item: '+ ടിക്കറ്റ് പ്രൈസ് / ടൂറിസ്റ്റ് പാക്കേജ്',
+                    col_ticket_price: 'ടിക്കറ്റ് പ്രൈസ്',
+                    col_tourist_pkg: 'ടൂറിസ്റ്റ് പാക്കേജ്',
+                    col_categories: 'കാറ്റഗറികൾ',
+                    food_kicker: 'തിങ്കൾ – ഞായർ',
+                    food_title: 'വീക്ലി ഫുഡ് മെനു (തിങ്കൾ – ഞായർ)',
+                    btn_edit_menu: 'ഫുഡ് മെനു മാറ്റുക',
+                    ft_kicker: 'ഗ്ലോബൽ ട്രാവൽ',
+                    ft_title: 'ഫോറിൻ ടൂറിസ്റ്റ് ആൻഡ് ട്രാവൽസ്',
+                    btn_edit_ft: 'എഡിറ്റ് ചെയ്യുക',
+                    rev_kicker: 'അഭിപ്രായങ്ങൾ',
+                    rev_title: 'കസ്റ്റമർ റിവ്യൂ',
+                    rev_form_title: 'റിവ്യൂ സമർപ്പിക്കുക',
+                    lbl_name: 'പേര് *',
+                    lbl_service: 'സർവീസ് *',
+                    lbl_rating: 'റേറ്റിംഗ് *',
+                    lbl_experience: 'റിവ്യൂ എക്സ്പീരിയൻസ് *',
+                    btn_submit_rev: 'സബ്മിറ്റ് ചെയ്യുക',
+                    footer_desc: 'പ്രീമിയം ഉംറ പാക്കേജുകൾ, വിസ സർവീസ്, ടൂറിസ്റ്റ് പാക്കേജുകൾ, ഫ്ലൈറ്റ് ടിക്കറ്റുകൾ, സ്പെഷ്യൽ അക്കമഡേഷൻ, വീക്ലി ഫുഡ് മെനു.',
+                    footer_links: 'ലൊക്കേഷൻ & Instagram'
+                }
+            };
+
+            const DEFAULT_CATS = [
+                { id: 'cat-umrah', name: 'Umrah Package', icon: '🕋', locked: true },
+                { id: 'cat-visa', name: 'Visa Service', icon: '🛂', locked: true },
+                { id: 'cat-ticket', name: 'Flight Ticket', icon: '✈️', locked: true },
+                { id: 'cat-tourist', name: 'Tourist Package', icon: '🌍', locked: true }
+            ];
+
+            const DEFAULT_ITEMS = [
+                { id: 'it-1', colType: 'ticket', catId: 'cat-ticket', title: 'KSA — India Flight Ticket', price: 'SAR 620', desc: 'Flexible booking options & direct assistance.', image: '', imgSize: 'h-44', imgFit: 'object-cover' },
+                { id: 'it-2', colType: 'ticket', catId: 'cat-umrah', title: 'Umrah Package Fare', price: 'SAR 1,450', desc: 'Complete Umrah package rate (editable by Admin).', image: '', imgSize: 'h-44', imgFit: 'object-cover' },
+                { id: 'it-3', colType: 'tourist', catId: 'cat-tourist', title: 'Dubai Holiday Package', price: 'SAR 1,850', desc: 'Hotel stay, city tour & travel support.', image: '', imgSize: 'h-44', imgFit: 'object-cover' },
+                { id: 'it-4', colType: 'tourist', catId: 'cat-umrah', title: 'Special Umrah Tour Package', price: 'SAR 1,650', desc: 'Guided pilgrimage & comfort arrangements.', image: '', imgSize: 'h-44', imgFit: 'object-cover' }
+            ];
+
+            const DEFAULT_UPDATES = [
+                { id: 'u-1', type: 'Latest Update', title: 'Umrah Packages Open for Booking', desc: 'Reserve your seat early for upcoming Umrah batches and visa guidance.', image: '', imgSize: 'h-48' },
+                { id: 'u-2', type: 'Special Accommodation', title: 'Comfort Hotel & Stay Options', desc: 'Clean, convenient accommodation arrangements for pilgrims and travelers.', image: '', imgSize: 'h-48' }
+            ];
+
+            const DEFAULT_MENU = {
+                mon: { label: 'Monday (തിങ്കൾ)', breakfast: 'Idli, Sambar, Puttu, Kadala, Chutney', lunch: 'Rice, Curry, Fish/Chicken fry, Pappadam, Pickle', dinner: 'Porotta, Chapathi, Curry, Fruits' },
+                tue: { label: 'Tuesday (ചൊവ്വ)', breakfast: 'Dosa, Poori, Bhaji, Chutney', lunch: 'Rice, Ghee Rice, Curry, Payasam, Pappadam', dinner: 'Chapathi, Porotta, Kabsa/Curry, Fruits' },
+                wed: { label: 'Wednesday (ബുധൻ)', breakfast: 'Idiyappam, Dosa, Egg/Veg Curry', lunch: 'Rice, Rasam, Curry, Fish/Chicken fry, Pickle', dinner: 'Porotta, Chapathi, Fried Rice/Curry, Fruits' },
+                thu: { label: 'Thursday (വ്യാഴം)', breakfast: 'Puttu, Idli, Kadala, Sambar', lunch: 'Rice, Curry, Pachadi, Fry, Pappadam, Pickle', dinner: 'Ghee Rice, Porotta, Chapathi, Curry, Fruits' },
+                fri: { label: 'Friday (വെള്ളി)', breakfast: 'Wheat Porotta, Idli, Veg/Egg Curry', lunch: 'Biriyani / Rice, Salad, Payasam, Pickle', dinner: 'Porotta, Chapathi, Curry, Fruits' },
+                sat: { label: 'Saturday (ശനി)', breakfast: 'Dosa, Idli, Sambar, Chutney', lunch: 'Rice, Curry, Fish Fry, Pappadam, Pickle', dinner: 'Porotta, Chapathi, Kanji/Curry, Fruits' },
+                sun: { label: 'Sunday (ഞായർ)', breakfast: 'Puttu, Dosa, Upma, Curry', lunch: 'Rice, Sambar, Curry, Fry, Pappadam, Pickle', dinner: 'Porotta, Chapathi, Special Curry, Fruits' }
+            };
+
+            const DEFAULT_HL = {
+                uTitle: 'Umrah Service — Our Primary Specialty',
+                uDesc: 'We organize complete Umrah packages with comfortable hotel stays, smooth transport, guided Ziyarat, and attentive support so pilgrims can focus on worship with peace of mind.',
+                vTitle: 'Visa Service — Clear & Timely Processing',
+                vDesc: 'Our visa service team guides travelers through Umrah visas, visit/tourist visas, and travel documentation with clear steps, document checks, and responsive follow-up.'
+            };
+
+            const DEFAULT_ABOUT = {
+                p1: 'FARIS Tours and Travels is dedicated to premium Umrah packages, visa services, tourist packages, flight tickets, special accommodations, and welcoming hospitality. We primarily organize complete Umrah packages with care, clarity, and dependable service.',
+                p2: 'Whether you are reaching out from Saudi Arabia (+966544672997) or India (+917025443638), our team assists you directly via call, WhatsApp, email, Instagram, and live location.',
+                image: '',
+                imgSize: 'h-60'
+            };
+
+            const DEFAULT_FOREIGN = {
+                p1: 'Foreign Tourist and Travels supports international visitors and cross-border travelers with tailored itineraries, accommodation coordination, visa guidance, and seamless local assistance.',
+                p2: 'Connect with us directly for international travel inquiries, tourist packages, and live location assistance.',
+                image: '',
+                imgSize: 'h-60'
+            };
+
+            const DEFAULT_REVIEWS = [
+                { id: 'r-1', name: 'Muhammed Fayiz', service: 'Umrah Package', rating: 5, experience: 'Well-organized Umrah package and helpful team throughout.' },
+                { id: 'r-2', name: 'Fathima Nasrin', service: 'Visa Service', rating: 5, experience: 'Smooth visa guidance and quick response on phone and WhatsApp.' }
+            ];
+
+            function load(key, fb) {
+                try {
+                    const v = localStorage.getItem(key);
+                    return v ? JSON.parse(v) : JSON.parse(JSON.stringify(fb));
+                } catch (e) {
+                    return JSON.parse(JSON.stringify(fb));
+                }
+            }
+
+            function save(key, val) {
+                try {
+                    localStorage.setItem(key, JSON.stringify(val));
+                    return true;
+                } catch (e) {
+                    toast('Image size is too large for browser storage. Try a smaller image.', true);
+                    return false;
+                }
+            }
+
+            function esc(s) {
+                return String(s ?? '').replace(/[&<>"']/g, function (c) {
+                    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+                });
+            }
+
+            function toast(msg, err) {
+                const c = document.getElementById('toast-container');
+                if (!c) return;
+                const d = document.createElement('div');
+                d.className = `pointer-events-auto px-4 py-3 rounded-2xl shadow-xl border text-xs sm:text-sm font-bold flex items-center gap-2 ${
+                    err ? 'bg-red-700 text-white border-red-400' : 'bg-sapphire text-champagne border-royalGold'
+                }`;
+                d.innerHTML = `<i class="fa-solid ${err ? 'fa-circle-exclamation' : 'fa-circle-check text-royalGold'}"></i><span>${esc(msg)}</span>`;
+                c.appendChild(d);
+                setTimeout(() => d.remove(), 3000);
+            }
+
+            function processImageFile(file, cb) {
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = function (ev) {
+                    const img = new Image();
+                    img.onload = function () {
+                        const maxSide = 1280;
+                        let w = img.width;
+                        let h = img.height;
+                        if (w > maxSide || h > maxSide) {
+                            if (w >= h) {
+                                h = Math.round((h * maxSide) / w);
+                                w = maxSide;
+                            } else {
+                                w = Math.round((w * maxSide) / h);
+                                h = maxSide;
+                            }
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.imageSmoothingEnabled = true;
+                        ctx.imageSmoothingQuality = 'high';
+                        ctx.drawImage(img, 0, 0, w, h);
+                        cb(canvas.toDataURL('image/jpeg', 0.88));
+                    };
+                    img.src = ev.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+
+            let lang = localStorage.getItem(KEYS.LANG) || 'ml';
+            let isAdmin = sessionStorage.getItem(KEYS.ADMIN) === 'true';
+            let cats = load(KEYS.CATS, DEFAULT_CATS);
+            let items = load(KEYS.ITEMS, DEFAULT_ITEMS);
+            let updates = load(KEYS.UPDATES, DEFAULT_UPDATES);
+            let menu = load(KEYS.MENU, DEFAULT_MENU);
+            let hl = load(KEYS.HL, DEFAULT_HL);
+            let about = load(KEYS.ABOUT, DEFAULT_ABOUT);
+            let foreign = load(KEYS.FOREIGN, DEFAULT_FOREIGN);
+            let reviews = load(KEYS.REVIEWS, DEFAULT_REVIEWS);
+
+            let activeCat = 'all';
+            let activeDay = 'mon';
+            let tempPkgImg = '';
+            let tempUpdImg = '';
+            let tempTextImg = '';
+
+            function applyLang(l) {
+                lang = I18N[l] ? l : 'ml';
+                localStorage.setItem(KEYS.LANG, lang);
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                const dict = I18N[lang];
+                document.querySelectorAll('[data-i18n]').forEach((el) => {
+                    const k = el.getAttribute('data-i18n');
+                    if (dict[k]) el.textContent = dict[k];
+                });
+                document.querySelectorAll('.lang-btn').forEach((b) => {
+                    b.classList.toggle('is-active', b.getAttribute('data-lang') === lang);
+                });
+                renderFoodTabs();
+                renderFoodMeals();
+                syncAdminUI();
+            }
+
+            function syncAdminUI() {
+                document.querySelectorAll('.admin-only-btn').forEach((el) => {
+                    el.classList.toggle('hidden', !isAdmin);
+                    if (isAdmin) el.classList.add('inline-flex');
+                });
+                document.getElementById('admin-active-ribbon').classList.toggle('hidden', !isAdmin);
+                const logoutBtn = document.getElementById('header-logout-btn');
+                logoutBtn.classList.toggle('hidden', !isAdmin);
+                logoutBtn.classList.toggle('inline-flex', isAdmin);
+                document.getElementById('header-admin-status-label').textContent = isAdmin ? 'Admin Active' : I18N[lang].admin_login_cta;
+            }
+
+            function renderAboutAndForeign() {
+                document.getElementById('about-main-p1').textContent = about.p1;
+                document.getElementById('about-main-p2').textContent = about.p2;
+                document.getElementById('about-image-slot').innerHTML = about.image
+                    ? `<div class="w-full ${esc(about.imgSize || 'h-60')} rounded-2xl overflow-hidden border border-royalGold/40 bg-sapphire/5">
+                           <img src="${about.image}" alt="About Image" class="w-full h-full object-cover">
+                       </div>`
+                    : '';
+
+                document.getElementById('foreign-about-p1').textContent = foreign.p1;
+                document.getElementById('foreign-about-p2').textContent = foreign.p2;
+                document.getElementById('foreign-image-slot').innerHTML = foreign.image
+                    ? `<div class="w-full ${esc(foreign.imgSize || 'h-60')} rounded-2xl overflow-hidden border border-royalGold/40 bg-sapphire">
+                           <img src="${foreign.image}" alt="Foreign Tourist Image" class="w-full h-full object-cover">
+                       </div>`
+                    : '';
+
+                document.getElementById('hl-umrah-title').textContent = hl.uTitle;
+                document.getElementById('hl-umrah-desc').textContent = hl.uDesc;
+                document.getElementById('hl-visa-title').textContent = hl.vTitle;
+                document.getElementById('hl-visa-desc').textContent = hl.vDesc;
+            }
+
+            function renderUpdates() {
+                const g = document.getElementById('updates-grid');
+                g.innerHTML = updates.map((u) => {
+                    const imgHtml = u.image
+                        ? `<div class="w-full ${esc(u.imgSize || 'h-48')} rounded-2xl overflow-hidden border border-royalGold/35 bg-sapphire mb-3">
+                               <img src="${u.image}" alt="${esc(u.title)}" class="w-full h-full object-cover">
+                           </div>`
+                        : '';
+                    return `
+                        <article class="rounded-3xl bg-gradient-to-br from-sapphire to-sapphireLight text-ivory border-2 border-royalGold/55 p-6 gold-border-glow flex flex-col justify-between gap-4">
+                            <div class="space-y-2.5">
+                                ${imgHtml}
+                                <span class="px-3 py-1 rounded-full bg-royalGold text-sapphire text-xs font-extrabold">${esc(u.type)}</span>
+                                <h3 class="text-lg font-extrabold text-champagne">${esc(u.title)}</h3>
+                                <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">${esc(u.desc)}</p>
+                            </div>
+                            ${isAdmin ? `<button type="button" data-del-upd="${esc(u.id)}" class="self-start px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-bold">Delete</button>` : ''}
+                        </article>
+                    `;
+                }).join('');
+            }
+
+            function itemCardHtml(it) {
+                const cat = cats.find((c) => c.id === it.catId);
+                const imgHtml = it.image
+                    ? `<div class="w-full ${esc(it.imgSize || 'h-44')} rounded-xl overflow-hidden border border-royalGold/30 bg-alabaster">
+                           <img src="${it.image}" alt="${esc(it.title)}" class="w-full h-full ${esc(it.imgFit || 'object-cover')}">
+                       </div>`
+                    : '';
+                return `
+                    <div class="rounded-2xl bg-white border border-royalGold/35 p-4 shadow-sm space-y-2.5">
+                        ${imgHtml}
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="font-extrabold text-sm text-sapphire">${esc(it.title)}</div>
+                            <span class="px-2.5 py-1 rounded-xl bg-gradient-to-r from-royalGold to-champagne text-sapphire text-xs font-extrabold shrink-0">${esc(it.price)}</span>
+                        </div>
+                        ${cat ? `<div class="text-[11px] font-bold text-emeraldLux">${esc(cat.icon || '')} ${esc(cat.name)}</div>` : ''}
+                        <p class="text-xs text-slate-600 leading-relaxed">${esc(it.desc)}</p>
+                        ${isAdmin ? `
+                            <div class="flex gap-2 pt-2 border-t border-slate-100">
+                                <button type="button" data-edit-item="${esc(it.id)}" class="px-3 py-1.5 rounded-lg bg-sapphire text-champagne text-xs font-bold">Edit</button>
+                                <button type="button" data-del-item="${esc(it.id)}" class="px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-bold">Delete</button>
+                            </div>` : ''}
+                    </div>
+                `;
+            }
+
+            function renderThreeColumns() {
+                document.getElementById('col-tickets-list').innerHTML = items.filter((i) => i.colType === 'ticket').map(itemCardHtml).join('') || '<p class="text-xs text-slate-500">No ticket prices yet.</p>';
+                document.getElementById('col-tourist-list').innerHTML = items.filter((i) => i.colType === 'tourist').map(itemCardHtml).join('') || '<p class="text-xs text-slate-500">No tourist packages yet.</p>';
+
+                document.getElementById('col-categories-list').innerHTML = cats.map((c) => {
+                    const active = activeCat === c.id;
+                    return `
+                        <button type="button" data-pick-cat="${esc(c.id)}" class="w-full px-3.5 py-2.5 rounded-2xl text-xs font-extrabold flex items-center justify-between transition min-h-[42px] ${
+                            active ? 'bg-royalGold text-sapphire' : 'bg-white/10 hover:bg-white/20 text-champagne border border-white/15'
+                        }">
+                            <span>${esc(c.icon || '📁')} ${esc(c.name)}</span>
+                            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </button>
+                    `;
+                }).join('');
+
+                const filtered = activeCat === 'all' ? items : items.filter((i) => i.catId === activeCat);
+                document.getElementById('category-filtered-preview').innerHTML = `
+                    <div class="text-[11px] font-bold uppercase text-royalGold">Matching Items (${filtered.length})</div>
+                    ${filtered.slice(0, 3).map((f) => `
+                        <div class="p-2.5 rounded-xl bg-white/10 text-xs flex items-center justify-between gap-2">
+                            <span class="font-bold text-white truncate">${esc(f.title)}</span>
+                            <span class="text-champagne font-extrabold shrink-0">${esc(f.price)}</span>
+                        </div>
+                    `).join('')}
+                `;
+
+                document.getElementById('pkg-category').innerHTML = cats.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+
+                document.getElementById('cat-manage-list').innerHTML = cats.map((c) => `
+                    <span class="px-3 py-1.5 rounded-xl bg-alabaster border border-royalGold/40 text-xs font-bold text-sapphire inline-flex items-center gap-1.5">
+                        <span>${esc(c.icon || '')} ${esc(c.name)}</span>
+                        ${c.locked ? '' : `<button type="button" data-del-cat="${esc(c.id)}" class="text-red-600 font-extrabold">✕</button>`}
+                    </span>
+                `).join('');
+            }
+
+            const DAY_ORDER = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+
+            function renderFoodTabs() {
+                document.getElementById('food-day-tabs').innerHTML = DAY_ORDER.map((k) => {
+                    const d = menu[k] || DEFAULT_MENU[k];
+                    const active = activeDay === k;
+                    return `
+                        <button type="button" data-pick-day="${k}" class="px-4 py-2.5 rounded-2xl text-xs font-extrabold whitespace-nowrap transition min-h-[42px] ${
+                            active ? 'bg-sapphire text-champagne shadow' : 'bg-white text-sapphire border border-royalGold/40 hover:bg-royalGold/15'
+                        }">${esc(d.label)}</button>
+                    `;
+                }).join('');
+            }
+
+            function renderFoodMeals() {
+                const d = menu[activeDay] || DEFAULT_MENU.mon;
+                const meals = [
+                    { title: 'Breakfast', bg: 'from-amber-50 via-white to-champagne/20', icon: 'fa-sun text-amber-600', text: d.breakfast },
+                    { title: 'Lunch', bg: 'from-emerald-50 via-white to-alabaster', icon: 'fa-bowl-food text-emeraldLux', text: d.lunch },
+                    { title: 'Dinner', bg: 'from-slate-100 via-white to-royalGold/15', icon: 'fa-moon text-sapphire', text: d.dinner }
+                ];
+                document.getElementById('food-meals-grid').innerHTML = meals.map((m) => `
+                    <div class="rounded-3xl bg-gradient-to-br ${m.bg} border-2 border-royalGold/40 p-6 shadow-sm space-y-2">
+                        <div class="font-extrabold text-base text-sapphire flex items-center gap-2">
+                            <i class="fa-solid ${m.icon}"></i><span>${esc(m.title)}</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${esc(m.text)}</p>
+                    </div>
+                `).join('');
+            }
+
+            function renderReviews() {
+                document.getElementById('reviews-list').innerHTML = reviews.map((r) => {
+                    const stars = '★'.repeat(r.rating || 5) + '☆'.repeat(5 - (r.rating || 5));
+                    return `
+                        <article class="rounded-3xl bg-gradient-to-br from-white via-ivory to-royalGold/15 border-2 border-royalGold/40 p-5 shadow-sm flex flex-col justify-between gap-3">
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-amber-500 text-sm">${stars}</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-sapphire text-champagne text-[11px] font-bold">${esc(r.service)}</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">"${esc(r.experience)}"</p>
+                            </div>
+                            <div class="pt-2.5 border-t border-royalGold/25 flex items-center justify-between">
+                                <span class="text-xs font-extrabold text-sapphire">${esc(r.name)}</span>
+                                ${isAdmin ? `<button type="button" data-del-rev="${esc(r.id)}" class="text-xs font-bold text-red-600">Delete</button>` : ''}
+                            </div>
+                        </article>
+                    `;
+                }).join('');
+            }
+
+            function closeModals() {
+                document.querySelectorAll('.modal-backdrop').forEach((m) => m.classList.add('hidden'));
+            }
+
+            function showModal(id) {
+                closeModals();
+                document.getElementById(id).classList.remove('hidden');
+            }
+
+            document.addEventListener('click', function (e) {
+                const langBtn = e.target.closest('[data-lang]');
+                if (langBtn) return applyLang(langBtn.getAttribute('data-lang'));
+
+                if (e.target.closest('#mobile-menu-btn')) {
+                    const dr = document.getElementById('mobile-nav-drawer');
+                    const open = dr.classList.contains('hidden');
+                    dr.classList.toggle('hidden', !open);
+                    document.getElementById('mobile-menu-icon').className = open ? 'fa-solid fa-xmark text-lg' : 'fa-solid fa-bars text-lg';
+                    return;
+                }
+
+                if (e.target.closest('[data-close-drawer]')) {
+                    document.getElementById('mobile-nav-drawer').classList.add('hidden');
+                    document.getElementById('mobile-menu-icon').className = 'fa-solid fa-bars text-lg';
+                    return;
+                }
+
+                const phoneBtn = e.target.closest('[data-phone-sheet]');
+                if (phoneBtn) {
+                    const num = phoneBtn.getAttribute('data-phone-sheet');
+                    document.getElementById('phone-sheet-number-display').textContent = '+' + num;
+                    document.getElementById('phone-sheet-call-link').href = 'tel:+' + num;
+                    document.getElementById('phone-sheet-wa-link').href = 'https://wa.me/' + num;
+                    showModal('phone-choice-modal');
+                    return;
+                }
+
+                if (e.target.closest('[data-open-admin-modal]')) {
+                    document.getElementById('mobile-nav-drawer').classList.add('hidden');
+                    if (isAdmin) return toast('Admin mode is active');
+                    document.getElementById('admin-login-error').classList.add('hidden');
+                    showModal('admin-login-modal');
+                    return;
+                }
+
+                if (e.target.closest('[data-admin-logout]')) {
+                    isAdmin = false;
+                    sessionStorage.removeItem(KEYS.ADMIN);
+                    syncAdminUI();
+                    renderThreeColumns();
+                    renderUpdates();
+                    renderReviews();
+                    toast('Logged out');
+                    return;
+                }
+
+                if (e.target.closest('[data-close-modal]') || (e.target.classList && e.target.classList.contains('modal-backdrop'))) {
+                    closeModals();
+                    return;
+                }
+
+                const pickCat = e.target.closest('[data-pick-cat]');
+                if (pickCat) {
+                    const id = pickCat.getAttribute('data-pick-cat');
+                    activeCat = activeCat === id ? 'all' : id;
+                    renderThreeColumns();
+                    return;
+                }
+
+                const pickDay = e.target.closest('[data-pick-day]');
+                if (pickDay) {
+                    activeDay = pickDay.getAttribute('data-pick-day');
+                    renderFoodTabs();
+                    renderFoodMeals();
+                    return;
+                }
+
+                const editIt = e.target.closest('[data-edit-item]');
+                if (editIt && isAdmin) {
+                    const found = items.find((i) => i.id === editIt.getAttribute('data-edit-item'));
+                    if (found) {
+                        document.getElementById('pkg-edit-id').value = found.id;
+                        document.getElementById('pkg-column-type').value = found.colType;
+                        document.getElementById('pkg-category').value = found.catId;
+                        document.getElementById('pkg-title').value = found.title;
+                        document.getElementById('pkg-price').value = found.price;
+                        document.getElementById('pkg-desc').value = found.desc;
+                        document.getElementById('pkg-img-size').value = found.imgSize || 'h-44';
+                        document.getElementById('pkg-img-fit').value = found.imgFit || 'object-cover';
+                        tempPkgImg = found.image || '';
+                        const wrap = document.getElementById('pkg-img-preview-wrap');
+                        if (tempPkgImg) {
+                            document.getElementById('pkg-img-preview').src = tempPkgImg;
+                            wrap.classList.remove('hidden');
+                        } else {
+                            wrap.classList.add('hidden');
+                        }
+                        showModal('package-modal');
+                    }
+                    return;
+                }
+
+                const delIt = e.target.closest('[data-del-item]');
+                if (delIt && isAdmin) {
+                    items = items.filter((i) => i.id !== delIt.getAttribute('data-del-item'));
+                    save(KEYS.ITEMS, items);
+                    renderThreeColumns();
+                    toast('Removed');
+                    return;
+                }
+
+                const delUpd = e.target.closest('[data-del-upd]');
+                if (delUpd && isAdmin) {
+                    updates = updates.filter((u) => u.id !== delUpd.getAttribute('data-del-upd'));
+                    save(KEYS.UPDATES, updates);
+                    renderUpdates();
+                    toast('Removed');
+                    return;
+                }
+
+                const delRev = e.target.closest('[data-del-rev]');
+                if (delRev && isAdmin) {
+                    reviews = reviews.filter((r) => r.id !== delRev.getAttribute('data-del-rev'));
+                    save(KEYS.REVIEWS, reviews);
+                    renderReviews();
+                    toast('Removed');
+                    return;
+                }
+
+                const delCat = e.target.closest('[data-del-cat]');
+                if (delCat && isAdmin) {
+                    const id = delCat.getAttribute('data-del-cat');
+                    cats = cats.filter((c) => c.id !== id);
+                    if (activeCat === id) activeCat = 'all';
+                    save(KEYS.CATS, cats);
+                    renderThreeColumns();
+                    toast('Category removed');
+                }
+            });
+
+            document.getElementById('admin-login-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (document.getElementById('admin-username').value.trim() === ADMIN_ID && document.getElementById('admin-password').value.trim() === ADMIN_PASS) {
+                    isAdmin = true;
+                    sessionStorage.setItem(KEYS.ADMIN, 'true');
+                    closeModals();
+                    this.reset();
+                    syncAdminUI();
+                    renderThreeColumns();
+                    renderUpdates();
+                    renderReviews();
+                    toast('Admin Login Successful');
+                } else {
+                    document.getElementById('admin-login-error').classList.remove('hidden');
+                }
+            });
+
+            function resetPkgModal(colType) {
+                document.getElementById('package-form').reset();
+                document.getElementById('pkg-edit-id').value = '';
+                if (colType) document.getElementById('pkg-column-type').value = colType;
+                tempPkgImg = '';
+                document.getElementById('pkg-img-preview-wrap').classList.add('hidden');
+                renderThreeColumns();
+                showModal('package-modal');
+            }
+
+            document.getElementById('open-package-modal-btn').addEventListener('click', function () {
+                if (isAdmin) resetPkgModal();
+            });
+
+            document.querySelectorAll('[data-quick-add-type]').forEach((btn) => {
+                btn.addEventListener('click', function () {
+                    if (isAdmin) resetPkgModal(this.getAttribute('data-quick-add-type'));
+                });
+            });
+
+            document.getElementById('pkg-img-file').addEventListener('change', function (e) {
+                if (!isAdmin || !e.target.files[0]) return;
+                processImageFile(e.target.files[0], function (dataUrl) {
+                    tempPkgImg = dataUrl;
+                    document.getElementById('pkg-img-preview').src = dataUrl;
+                    document.getElementById('pkg-img-preview-wrap').classList.remove('hidden');
+                });
+            });
+
+            document.getElementById('pkg-remove-img-btn').addEventListener('click', function () {
+                tempPkgImg = '';
+                document.getElementById('pkg-img-file').value = '';
+                document.getElementById('pkg-img-preview-wrap').classList.add('hidden');
+            });
+
+            document.getElementById('package-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                const editId = document.getElementById('pkg-edit-id').value;
+                const obj = {
+                    id: editId || 'it-' + Date.now(),
+                    colType: document.getElementById('pkg-column-type').value,
+                    catId: document.getElementById('pkg-category').value,
+                    title: document.getElementById('pkg-title').value.trim(),
+                    price: document.getElementById('pkg-price').value.trim(),
+                    desc: document.getElementById('pkg-desc').value.trim(),
+                    image: tempPkgImg,
+                    imgSize: document.getElementById('pkg-img-size').value,
+                    imgFit: document.getElementById('pkg-img-fit').value
+                };
+                if (editId) items = items.map((i) => (i.id === editId ? obj : i));
+                else items.unshift(obj);
+                if (save(KEYS.ITEMS, items)) {
+                    renderThreeColumns();
+                    closeModals();
+                    toast('Saved');
+                }
+            });
+
+            function openCatModal() {
+                if (!isAdmin) return;
+                renderThreeColumns();
+                showModal('category-modal');
+            }
+            document.getElementById('open-category-modal-btn').addEventListener('click', openCatModal);
+            document.getElementById('open-category-modal-btn-col').addEventListener('click', openCatModal);
+
+            document.getElementById('category-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                cats.push({
+                    id: 'cat-' + Date.now(),
+                    name: document.getElementById('cat-name').value.trim(),
+                    icon: document.getElementById('cat-icon').value.trim() || '📁',
+                    locked: false
+                });
+                save(KEYS.CATS, cats);
+                renderThreeColumns();
+                this.reset();
+                toast('Category Added');
+            });
+
+            document.getElementById('open-update-modal-btn').addEventListener('click', function () {
+                if (!isAdmin) return;
+                document.getElementById('update-form').reset();
+                tempUpdImg = '';
+                document.getElementById('upd-img-preview-wrap').classList.add('hidden');
+                showModal('update-modal');
+            });
+
+            document.getElementById('upd-img-file').addEventListener('change', function (e) {
+                if (!isAdmin || !e.target.files[0]) return;
+                processImageFile(e.target.files[0], function (dataUrl) {
+                    tempUpdImg = dataUrl;
+                    document.getElementById('upd-img-preview').src = dataUrl;
+                    document.getElementById('upd-img-preview-wrap').classList.remove('hidden');
+                });
+            });
+
+            document.getElementById('upd-remove-img-btn').addEventListener('click', function () {
+                tempUpdImg = '';
+                document.getElementById('upd-img-file').value = '';
+                document.getElementById('upd-img-preview-wrap').classList.add('hidden');
+            });
+
+            document.getElementById('update-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                updates.unshift({
+                    id: 'u-' + Date.now(),
+                    type: document.getElementById('upd-type').value,
+                    title: document.getElementById('upd-title').value.trim(),
+                    desc: document.getElementById('upd-desc').value.trim(),
+                    image: tempUpdImg,
+                    imgSize: document.getElementById('upd-img-size').value
+                });
+                if (save(KEYS.UPDATES, updates)) {
+                    renderUpdates();
+                    closeModals();
+                    toast('Published');
+                }
+            });
+
+            document.getElementById('open-hl-modal-btn').addEventListener('click', function () {
+                if (!isAdmin) return;
+                document.getElementById('hl-u-title').value = hl.uTitle;
+                document.getElementById('hl-u-desc').value = hl.uDesc;
+                document.getElementById('hl-v-title').value = hl.vTitle;
+                document.getElementById('hl-v-desc').value = hl.vDesc;
+                showModal('hl-edit-modal');
+            });
+
+            document.getElementById('hl-edit-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                hl = {
+                    uTitle: document.getElementById('hl-u-title').value.trim(),
+                    uDesc: document.getElementById('hl-u-desc').value.trim(),
+                    vTitle: document.getElementById('hl-v-title').value.trim(),
+                    vDesc: document.getElementById('hl-v-desc').value.trim()
+                };
+                save(KEYS.HL, hl);
+                renderAboutAndForeign();
+                closeModals();
+                toast('Highlights Saved');
+            });
+
+            function fillMenuForm(k) {
+                const d = menu[k] || DEFAULT_MENU.mon;
+                document.getElementById('menu-b-input').value = d.breakfast;
+                document.getElementById('menu-l-input').value = d.lunch;
+                document.getElementById('menu-d-input').value = d.dinner;
+            }
+
+            document.getElementById('open-menu-edit-modal-btn').addEventListener('click', function () {
+                if (!isAdmin) return;
+                const sel = document.getElementById('menu-day-select');
+                sel.value = activeDay;
+                fillMenuForm(sel.value);
+                showModal('menu-edit-modal');
+            });
+
+            document.getElementById('menu-day-select').addEventListener('change', function () {
+                fillMenuForm(this.value);
+            });
+
+            document.getElementById('menu-edit-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                const k = document.getElementById('menu-day-select').value;
+                menu[k] = {
+                    ...(menu[k] || DEFAULT_MENU[k]),
+                    breakfast: document.getElementById('menu-b-input').value.trim(),
+                    lunch: document.getElementById('menu-l-input').value.trim(),
+                    dinner: document.getElementById('menu-d-input').value.trim()
+                };
+                save(KEYS.MENU, menu);
+                activeDay = k;
+                renderFoodTabs();
+                renderFoodMeals();
+                closeModals();
+                toast('Food Menu Saved');
+            });
+
+            function openTextModal(target) {
+                if (!isAdmin) return;
+                const src = target === 'foreign' ? foreign : about;
+                document.getElementById('text-modal-title').textContent = target === 'foreign' ? 'Edit Foreign Tourist and Travels' : 'Edit About';
+                document.getElementById('text-modal-target').value = target;
+                document.getElementById('text-p1').value = src.p1;
+                document.getElementById('text-p2').value = src.p2;
+                document.getElementById('text-img-size').value = src.imgSize || 'h-60';
+                tempTextImg = src.image || '';
+                const wrap = document.getElementById('text-img-preview-wrap');
+                if (tempTextImg) {
+                    document.getElementById('text-img-preview').src = tempTextImg;
+                    wrap.classList.remove('hidden');
+                } else {
+                    wrap.classList.add('hidden');
+                }
+                showModal('text-edit-modal');
+            }
+
+            document.getElementById('open-about-modal-btn').addEventListener('click', () => openTextModal('about'));
+            document.getElementById('open-foreign-about-btn').addEventListener('click', () => openTextModal('foreign'));
+
+            document.getElementById('text-img-file').addEventListener('change', function (e) {
+                if (!isAdmin || !e.target.files[0]) return;
+                processImageFile(e.target.files[0], function (dataUrl) {
+                    tempTextImg = dataUrl;
+                    document.getElementById('text-img-preview').src = dataUrl;
+                    document.getElementById('text-img-preview-wrap').classList.remove('hidden');
+                });
+            });
+
+            document.getElementById('text-remove-img-btn').addEventListener('click', function () {
+                tempTextImg = '';
+                document.getElementById('text-img-file').value = '';
+                document.getElementById('text-img-preview-wrap').classList.add('hidden');
+            });
+
+            document.getElementById('text-edit-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!isAdmin) return;
+                const target = document.getElementById('text-modal-target').value;
+                const data = {
+                    p1: document.getElementById('text-p1').value.trim(),
+                    p2: document.getElementById('text-p2').value.trim(),
+                    image: tempTextImg,
+                    imgSize: document.getElementById('text-img-size').value
+                };
+                if (target === 'foreign') {
+                    foreign = data;
+                    if (save(KEYS.FOREIGN, foreign)) {
+                        renderAboutAndForeign();
+                        closeModals();
+                        toast('Saved');
+                    }
+                } else {
+                    about = data;
+                    if (save(KEYS.ABOUT, about)) {
+                        renderAboutAndForeign();
+                        closeModals();
+                        toast('Saved');
+                    }
+                }
+            });
+
+            document.getElementById('review-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                reviews.unshift({
+                    id: 'r-' + Date.now(),
+                    name: document.getElementById('rev-name').value.trim(),
+                    service: document.getElementById('rev-service').value,
+                    rating: parseInt(document.getElementById('rev-rating').value, 10) || 5,
+                    experience: document.getElementById('rev-experience').value.trim()
+                });
+                save(KEYS.REVIEWS, reviews);
+                renderReviews();
+                this.reset();
+                toast('Review Submitted');
+            });
+
+            document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+            renderAboutAndForeign();
+            renderUpdates();
+            renderThreeColumns();
+            renderReviews();
+            applyLang(lang);
+        })();
+    </script>
+</body>
+</html>
